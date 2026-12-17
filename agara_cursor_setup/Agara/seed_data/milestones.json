@@ -1,0 +1,15 @@
+[
+  {"mock_id": "ms-1", "project_mock_id": "proj-skyline-villa", "title": "Concept Approval", "milestone_date": "2025-09-15", "frontend_status": "completed"},
+  {"mock_id": "ms-2", "project_mock_id": "proj-skyline-villa", "title": "Schematic Design", "milestone_date": "2025-11-30", "frontend_status": "completed"},
+  {"mock_id": "ms-3", "project_mock_id": "proj-skyline-villa", "title": "Working Drawings", "milestone_date": "2026-02-28", "frontend_status": "completed"},
+  {"mock_id": "ms-4", "project_mock_id": "proj-skyline-villa", "title": "Civil Work", "milestone_date": "2026-06-30", "frontend_status": "completed"},
+  {"mock_id": "ms-5", "project_mock_id": "proj-skyline-villa", "title": "Interior Finishes", "milestone_date": "2026-10-15", "frontend_status": "in_progress"},
+  {"mock_id": "ms-6", "project_mock_id": "proj-skyline-villa", "title": "Furniture & Fixtures", "milestone_date": "2026-11-30", "frontend_status": "upcoming"},
+  {"mock_id": "ms-7", "project_mock_id": "proj-skyline-villa", "title": "Final Handover", "milestone_date": "2026-12-15", "frontend_status": "upcoming"},
+  {"mock_id": "ms-lake-1", "project_mock_id": "proj-lakeside-residence", "title": "Site Mobilization", "milestone_date": "2026-04-01", "frontend_status": "completed"},
+  {"mock_id": "ms-lake-2", "project_mock_id": "proj-lakeside-residence", "title": "Foundation Complete", "milestone_date": "2026-06-15", "frontend_status": "in_progress"},
+  {"mock_id": "ms-lake-3", "project_mock_id": "proj-lakeside-residence", "title": "RCC Structure — Ground + First Floor", "milestone_date": "2026-09-30", "frontend_status": "upcoming"},
+  {"mock_id": "ms-lake-4", "project_mock_id": "proj-lakeside-residence", "title": "Structure Complete", "milestone_date": "2026-12-15", "frontend_status": "upcoming"},
+  {"mock_id": "ms-lake-5", "project_mock_id": "proj-lakeside-residence", "title": "MEP & Finishes", "milestone_date": "2027-03-30", "frontend_status": "upcoming"},
+  {"mock_id": "ms-lake-6", "project_mock_id": "proj-lakeside-residence", "title": "Final Handover", "milestone_date": "2027-05-30", "frontend_status": "upcoming"}
+]

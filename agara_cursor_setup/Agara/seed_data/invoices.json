@@ -1,0 +1,49 @@
+[
+  {
+    "mock_id": "inv-1",
+    "project_mock_id": "proj-skyline-villa",
+    "invoice_number": "INV-001",
+    "amount": "2500000.00",
+    "issued_date": "2026-05-01",
+    "due_date": "2026-05-30",
+    "frontend_status": "paid",
+    "payment_date": "2026-05-30"
+  },
+  {
+    "mock_id": "inv-2",
+    "project_mock_id": "proj-skyline-villa",
+    "invoice_number": "INV-002",
+    "amount": "1800000.00",
+    "issued_date": "2026-06-15",
+    "due_date": "2026-07-15",
+    "frontend_status": "pending"
+  },
+  {
+    "mock_id": "inv-3",
+    "project_mock_id": "proj-emerald-retail",
+    "invoice_number": "INV-003",
+    "amount": "850000.00",
+    "issued_date": "2026-06-03",
+    "due_date": "2026-07-03",
+    "frontend_status": "pending"
+  },
+  {
+    "mock_id": "inv-4",
+    "project_mock_id": "proj-aurora-office",
+    "invoice_number": "INV-004",
+    "amount": "1500000.00",
+    "issued_date": "2026-06-01",
+    "due_date": "2026-06-28",
+    "frontend_status": "paid",
+    "payment_date": "2026-06-28"
+  },
+  {
+    "mock_id": "inv-5",
+    "project_mock_id": "proj-kapoor-showroom",
+    "invoice_number": "INV-005",
+    "amount": "420000.00",
+    "issued_date": "2026-05-15",
+    "due_date": "2026-06-15",
+    "frontend_status": "overdue"
+  }
+]

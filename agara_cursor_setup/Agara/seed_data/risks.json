@@ -1,0 +1,5 @@
+[
+  {"project_mock_id": "proj-skyline-villa", "type": "Budget", "severity": "warning", "description": "Project may exceed budget by 8% due to marble price increase"},
+  {"project_mock_id": "proj-skyline-villa", "type": "Material", "severity": "warning", "description": "Italian marble delivery delayed by 2 weeks"},
+  {"project_mock_id": "proj-lakeside-residence", "type": "Approval", "severity": "warning", "description": "Fire NOC pending — may delay MEP work by 3 weeks"}
+]

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+
+# Databases and backups
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.db
+*.zip
+database_backups/
+backups/
+
+# Local development
+.wrangler/
+dist/
+build/
+*.log
+scratch/

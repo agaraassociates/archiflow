@@ -1,0 +1,484 @@
+[
+  {
+    "mock_id": "proj-skyline-villa",
+    "client_mock_id": "client-mehta",
+    "name": "Skyline Villa",
+    "type": "residential",
+    "frontend_status": "execution",
+    "progress_percent": 68,
+    "metadata": {
+      "serviceTypes": [
+        "architecture",
+        "interior_design",
+        "turnkey",
+        "construction_supervision"
+      ],
+      "location": "Bandra West",
+      "city": "Mumbai",
+      "startDate": "2025-08-01",
+      "expectedCompletion": "2026-12-15",
+      "description": "4BHK luxury residence with panoramic sea views, contemporary minimal interiors.",
+      "healthScore": 82,
+      "budget": 8500000,
+      "spent": 5230000,
+      "profit": 1840000,
+      "team": [
+        "Rahul Sharma",
+        "Priya Nair",
+        "Amit Joshi"
+      ],
+      "kanban_tasks": [
+        {
+          "id": "kb-1",
+          "title": "Marble flooring installation",
+          "description": "Master bedroom Italian marble",
+          "column": "in_progress",
+          "priority": "high",
+          "assignee": "Amit Joshi"
+        },
+        {
+          "id": "kb-2",
+          "title": "Electrical rough-in",
+          "description": "First floor wiring",
+          "column": "todo",
+          "priority": "medium",
+          "assignee": "Site Team A"
+        },
+        {
+          "id": "kb-3",
+          "title": "Kitchen cabinet installation",
+          "description": "Modular kitchen fitting",
+          "column": "inspection",
+          "priority": "high",
+          "assignee": "Modular Team"
+        },
+        {
+          "id": "kb-4",
+          "title": "Civil work \u2014 ground floor",
+          "description": "Completed structural work",
+          "column": "done",
+          "priority": "low",
+          "assignee": "Civil Contractor"
+        }
+      ],
+      "site_photos": [
+        {
+          "id": "sp-1",
+          "caption": "Living room marble installation",
+          "date": "2026-06-29"
+        },
+        {
+          "id": "sp-2",
+          "caption": "Kitchen modular fitting progress",
+          "date": "2026-06-28"
+        },
+        {
+          "id": "sp-3",
+          "caption": "Master bath tile work",
+          "date": "2026-06-27"
+        },
+        {
+          "id": "sp-4",
+          "caption": "Electrical conduit routing",
+          "date": "2026-06-25"
+        }
+      ],
+      "daily_logs": [
+        {
+          "date": "2026-06-30",
+          "workers": 12,
+          "summary": "Marble polishing in master bedroom. 60% complete."
+        },
+        {
+          "date": "2026-06-29",
+          "workers": 14,
+          "summary": "Kitchen cabinet installation started. Plumbing checked."
+        },
+        {
+          "date": "2026-06-28",
+          "workers": 10,
+          "summary": "False ceiling work in living room. Electrical rough-in."
+        }
+      ],
+      "issues": [
+        {
+          "id": "1",
+          "title": "Marble delivery delay",
+          "priority": "high",
+          "status": "open"
+        },
+        {
+          "id": "2",
+          "title": "Electrical point relocation",
+          "priority": "medium",
+          "status": "in_progress"
+        },
+        {
+          "id": "3",
+          "title": "Paint shade mismatch",
+          "priority": "low",
+          "status": "resolved"
+        }
+      ]
+    }
+  },
+  {
+    "mock_id": "proj-lakeside-residence",
+    "client_mock_id": "client-sharma",
+    "name": "Lakeside Residence",
+    "type": "residential",
+    "frontend_status": "execution",
+    "progress_percent": 32,
+    "metadata": {
+      "serviceTypes": [
+        "architecture",
+        "construction",
+        "project_management"
+      ],
+      "location": "Baner",
+      "city": "Pune",
+      "startDate": "2026-03-15",
+      "expectedCompletion": "2027-05-30",
+      "description": "3-storey villa with basement parking, landscaped garden, and premium finishes.",
+      "constructionDetails": {
+        "constructionType": "villa",
+        "foundationType": "raft",
+        "structuralSystem": "rcc_frame",
+        "numberOfFloors": 3,
+        "plotArea": 4500,
+        "builtUpArea": 7200,
+        "contractor": {
+          "name": "Vikram Patil",
+          "contact": "+91 98765 11122",
+          "company": "Patil Constructions Pvt Ltd",
+          "license": "MH-CON-2019-4521"
+        },
+        "estimatedConstructionBudget": 12500000,
+        "materialBudget": 7500000,
+        "labourBudget": 3500000,
+        "constructionMethod": "conventional",
+        "siteMobilizationDate": "2026-04-01",
+        "requiredMachinery": [
+          "Tower Crane",
+          "Concrete Pump",
+          "Excavator",
+          "Scaffolding System"
+        ],
+        "requiredApprovals": [
+          "Building Plan Sanction",
+          "Fire NOC",
+          "Environmental Clearance",
+          "Structural Stability Certificate"
+        ],
+        "safetyCompliance": [
+          "PPE for all workers",
+          "Site safety signage",
+          "First aid station",
+          "Fire extinguishers",
+          "Daily toolbox talks"
+        ],
+        "milestones": [
+          {
+            "title": "Site Mobilization",
+            "targetDate": "2026-04-01"
+          },
+          {
+            "title": "Foundation Complete",
+            "targetDate": "2026-06-15"
+          },
+          {
+            "title": "RCC Structure \u2014 Ground + First Floor",
+            "targetDate": "2026-09-30"
+          },
+          {
+            "title": "Structure Complete",
+            "targetDate": "2026-12-15"
+          },
+          {
+            "title": "MEP & Finishes",
+            "targetDate": "2027-03-30"
+          },
+          {
+            "title": "Final Handover",
+            "targetDate": "2027-05-30"
+          }
+        ]
+      },
+      "healthScore": 85,
+      "budget": 12500000,
+      "spent": 3800000,
+      "profit": 1875000,
+      "team": [
+        "Rahul Sharma",
+        "Amit Joshi",
+        "Site Team B"
+      ],
+      "kanban_tasks": [
+        {
+          "id": "kb-lake-1",
+          "title": "Obtain building plan sanction",
+          "description": "Building Plan Sanction, Fire NOC, Environmental Clearance",
+          "column": "done",
+          "priority": "high",
+          "assignee": "Amit Joshi"
+        },
+        {
+          "id": "kb-lake-2",
+          "title": "Site mobilization setup",
+          "description": "Tower Crane, Concrete Pump, Excavator deployed",
+          "column": "done",
+          "priority": "high",
+          "assignee": "Patil Constructions"
+        },
+        {
+          "id": "kb-lake-3",
+          "title": "Foundation excavation & raft casting",
+          "description": "Raft foundation \u2014 4500 sqft",
+          "column": "in_progress",
+          "priority": "high",
+          "assignee": "Patil Constructions"
+        },
+        {
+          "id": "kb-lake-4",
+          "title": "Safety compliance audit",
+          "description": "PPE, signage, first aid station verified",
+          "column": "inspection",
+          "priority": "medium",
+          "assignee": "Site Engineer"
+        }
+      ],
+      "site_photos": [
+        {
+          "id": "sp-6",
+          "caption": "Raft foundation casting",
+          "date": "2026-06-30"
+        }
+      ]
+    }
+  },
+  {
+    "mock_id": "proj-aurora-office",
+    "client_mock_id": "client-desai",
+    "name": "Aurora Tech Office",
+    "type": "office",
+    "frontend_status": "design_dev",
+    "progress_percent": 42,
+    "metadata": {
+      "serviceTypes": [
+        "architecture",
+        "interior_design",
+        "design_build"
+      ],
+      "location": "BKC",
+      "city": "Mumbai",
+      "startDate": "2026-01-15",
+      "expectedCompletion": "2027-03-30",
+      "description": "12,000 sqft open-plan tech office with collaborative zones and wellness areas.",
+      "healthScore": 91,
+      "budget": 15000000,
+      "spent": 3200000,
+      "profit": 2100000,
+      "team": [
+        "Rahul Sharma",
+        "Sneha Iyer"
+      ]
+    }
+  },
+  {
+    "mock_id": "proj-emerald-retail",
+    "client_mock_id": "client-patel",
+    "name": "Emerald Retail Flagship",
+    "type": "retail",
+    "frontend_status": "execution",
+    "progress_percent": 55,
+    "metadata": {
+      "serviceTypes": [
+        "interior_design",
+        "turnkey",
+        "construction_supervision"
+      ],
+      "location": "CG Road",
+      "city": "Ahmedabad",
+      "startDate": "2025-11-01",
+      "expectedCompletion": "2026-09-30",
+      "description": "2,500 sqft premium retail showroom with experiential product zones.",
+      "healthScore": 76,
+      "budget": 4200000,
+      "spent": 2100000,
+      "profit": 680000,
+      "team": [
+        "Priya Nair",
+        "Amit Joshi"
+      ],
+      "kanban_tasks": [
+        {
+          "id": "kb-5",
+          "title": "Display unit fabrication",
+          "description": "Custom retail displays",
+          "column": "in_progress",
+          "priority": "high",
+          "assignee": "Priya Nair"
+        },
+        {
+          "id": "kb-6",
+          "title": "MEP inspection",
+          "description": "Electrical and plumbing check",
+          "column": "todo",
+          "priority": "high",
+          "assignee": "Amit Joshi"
+        }
+      ],
+      "site_photos": [
+        {
+          "id": "sp-5",
+          "caption": "Display unit fabrication",
+          "date": "2026-06-26"
+        }
+      ]
+    }
+  },
+  {
+    "mock_id": "proj-zen-penthouse",
+    "client_mock_id": "client-sharma",
+    "name": "Zen Penthouse",
+    "type": "residential",
+    "frontend_status": "design_dev",
+    "progress_percent": 35,
+    "metadata": {
+      "serviceTypes": [
+        "architecture",
+        "interior_design",
+        "interior_consultancy"
+      ],
+      "location": "Koregaon Park",
+      "city": "Pune",
+      "startDate": "2026-03-01",
+      "expectedCompletion": "2027-01-20",
+      "description": "3BHK penthouse with Japanese-inspired interiors and rooftop garden.",
+      "healthScore": 88,
+      "budget": 6500000,
+      "spent": 1800000,
+      "profit": 1200000,
+      "team": [
+        "Rahul Sharma",
+        "Priya Nair"
+      ]
+    }
+  },
+  {
+    "mock_id": "proj-royal-banquet",
+    "client_mock_id": "client-reddy",
+    "name": "Royal Banquet Hall",
+    "type": "hospitality",
+    "frontend_status": "concept",
+    "progress_percent": 15,
+    "metadata": {
+      "serviceTypes": [
+        "architecture",
+        "architectural_consultancy",
+        "project_management"
+      ],
+      "location": "Jubilee Hills",
+      "city": "Hyderabad",
+      "startDate": "2026-05-01",
+      "expectedCompletion": "2027-06-30",
+      "description": "5,000 capacity banquet hall with grand lobby and landscaped approach.",
+      "healthScore": 95,
+      "budget": 22000000,
+      "spent": 800000,
+      "profit": 3500000,
+      "team": [
+        "Rahul Sharma",
+        "Sneha Iyer",
+        "Amit Joshi"
+      ]
+    }
+  },
+  {
+    "mock_id": "proj-kapoor-showroom",
+    "client_mock_id": "client-kapoor",
+    "name": "Kapoor Textiles Showroom",
+    "type": "commercial",
+    "frontend_status": "handover",
+    "progress_percent": 92,
+    "metadata": {
+      "serviceTypes": [
+        "interior_design",
+        "turnkey"
+      ],
+      "location": "MG Road",
+      "city": "Bangalore",
+      "startDate": "2025-06-01",
+      "expectedCompletion": "2026-07-15",
+      "description": "Textile showroom with fabric library and client consultation lounge.",
+      "healthScore": 94,
+      "budget": 3800000,
+      "spent": 3400000,
+      "profit": 520000,
+      "team": [
+        "Priya Nair"
+      ]
+    }
+  },
+  {
+    "mock_id": "proj-mehta-kitchen",
+    "client_mock_id": "client-mehta",
+    "name": "Mehta Kitchen Renovation",
+    "type": "residential",
+    "frontend_status": "execution",
+    "progress_percent": 72,
+    "metadata": {
+      "serviceTypes": [
+        "interior_design",
+        "renovation",
+        "turnkey"
+      ],
+      "location": "Juhu",
+      "city": "Mumbai",
+      "startDate": "2026-01-10",
+      "expectedCompletion": "2026-08-30",
+      "description": "Complete kitchen and dining renovation with Italian modular fittings.",
+      "healthScore": 79,
+      "budget": 2800000,
+      "spent": 1950000,
+      "profit": 420000,
+      "team": [
+        "Amit Joshi"
+      ],
+      "site_photos": [
+        {
+          "id": "sp-7",
+          "caption": "Cabinet dry fit check",
+          "date": "2026-06-24"
+        }
+      ]
+    }
+  },
+  {
+    "mock_id": "proj-green-cafe",
+    "client_mock_id": "client-patel",
+    "name": "Green Leaf Caf\u00e9",
+    "type": "hospitality",
+    "frontend_status": "completed",
+    "progress_percent": 100,
+    "metadata": {
+      "serviceTypes": [
+        "architecture",
+        "interior_design",
+        "design_build"
+      ],
+      "location": "Satellite",
+      "city": "Ahmedabad",
+      "startDate": "2025-09-01",
+      "expectedCompletion": "2026-04-01",
+      "description": "Organic caf\u00e9 with indoor garden and sustainable material palette.",
+      "healthScore": 98,
+      "budget": 2200000,
+      "spent": 2050000,
+      "profit": 380000,
+      "team": [
+        "Sneha Iyer"
+      ]
+    }
+  }
+]

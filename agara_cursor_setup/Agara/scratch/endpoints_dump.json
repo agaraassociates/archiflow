@@ -1,0 +1,2708 @@
+[
+  {
+    "url": "api/",
+    "name": "api-root",
+    "view": "api_root",
+    "module": "config.api_urls",
+    "perm_classes": [
+      "AllowAny"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/schema/",
+    "name": "schema",
+    "view": "SpectacularAPIView",
+    "module": "drf_spectacular.views",
+    "perm_classes": [
+      "AllowAny"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/docs/",
+    "name": "swagger-ui",
+    "view": "SpectacularSwaggerView",
+    "module": "drf_spectacular.views",
+    "perm_classes": [
+      "AllowAny"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/redoc/",
+    "name": "redoc",
+    "view": "SpectacularRedocView",
+    "module": "drf_spectacular.views",
+    "perm_classes": [
+      "AllowAny"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/auth/login/",
+    "name": "auth-login",
+    "view": "LoginView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "AllowAny"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/auth/logout/",
+    "name": "auth-logout",
+    "view": "LogoutView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "IsAuthenticated"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/auth/me/",
+    "name": "auth-me",
+    "view": "MeView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "IsAuthenticated"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/auth/password-reset/",
+    "name": "auth-password-reset",
+    "view": "PasswordResetRequestView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "AllowAny"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/auth/password-reset/confirm/",
+    "name": "auth-password-reset-confirm",
+    "view": "PasswordResetConfirmView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "AllowAny"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/auth/users/",
+    "name": "user-list-create",
+    "view": "UserListCreateView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/auth/users/<int:pk>/",
+    "name": "user-detail",
+    "view": "UserDetailView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PUT",
+        "action": "put"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/auth/users/<int:pk>/activate/",
+    "name": "user-activate",
+    "view": "UserActivateView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/auth/users/<int:pk>/deactivate/",
+    "name": "user-deactivate",
+    "view": "UserDeactivateView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/users/",
+    "name": "user-list-create",
+    "view": "UserListCreateView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/users/<int:pk>/",
+    "name": "user-detail",
+    "view": "UserDetailView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PUT",
+        "action": "put"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/users/<int:pk>/activate/",
+    "name": "user-activate",
+    "view": "UserActivateView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/users/<int:pk>/deactivate/",
+    "name": "user-deactivate",
+    "view": "UserDeactivateView",
+    "module": "apps.accounts.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/clients/",
+    "name": "client-list-create",
+    "view": "ClientListCreateView",
+    "module": "apps.clients.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/clients/deleted/",
+    "name": "client-deleted-list",
+    "view": "ClientDeletedListView",
+    "module": "apps.clients.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/clients/<int:client_id>/communications/",
+    "name": "client-communication-list-create",
+    "view": "ClientCommunicationListCreateView",
+    "module": "apps.clients.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsStudioStaff"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/clients/<int:client_id>/account/",
+    "name": "client-account-create",
+    "view": "ClientAccountCreateView",
+    "module": "apps.clients.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/clients/<int:client_id>/account/activate/",
+    "name": "client-account-activate",
+    "view": "ClientAccountActivateView",
+    "module": "apps.clients.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/clients/<int:client_id>/account/deactivate/",
+    "name": "client-account-deactivate",
+    "view": "ClientAccountDeactivateView",
+    "module": "apps.clients.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "CanManageUsers"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/clients/<int:client_id>/",
+    "name": "client-detail",
+    "view": "ClientDetailView",
+    "module": "apps.clients.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/clients/<int:client_id>/restore/",
+    "name": "client-restore",
+    "view": "ClientRestoreView",
+    "module": "apps.clients.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/clients/<int:client_id>/permanent/",
+    "name": "client-permanent-delete",
+    "view": "ClientPermanentDeleteView",
+    "module": "apps.clients.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/boq/floors/",
+    "name": "project-boq-floor-list",
+    "view": "ProjectBoqFloorListView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/boq/",
+    "name": "project-boq-list-create",
+    "view": "ProjectBoqListCreateView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/",
+    "name": "project-list-create",
+    "view": "ProjectListCreateView",
+    "module": "apps.projects.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/completed/",
+    "name": "project-completed-list",
+    "view": "ProjectCompletedListView",
+    "module": "apps.projects.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/deleted/",
+    "name": "project-deleted-list",
+    "view": "ProjectDeletedListView",
+    "module": "apps.projects.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/queries/",
+    "name": "project-query-list-create",
+    "view": "ProjectQueryListCreateView",
+    "module": "apps.projects.query_views",
+    "perm_classes": [
+      "IsAuthenticated"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/activities/",
+    "name": "project-activity-list",
+    "view": "ProjectActivityListView",
+    "module": "apps.projects.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminOrClientReadOnly"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/invoices/",
+    "name": "project-invoice-list-create",
+    "view": "ProjectInvoiceListCreateView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/expenses/",
+    "name": "project-expense-list-create",
+    "view": "ProjectExpenseListCreateView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/payments/",
+    "name": "project-payment-list-create",
+    "view": "ProjectPaymentListCreateView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/finance-summary/",
+    "name": "project-finance-summary",
+    "view": "ProjectFinanceSummaryView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/progress/",
+    "name": "project-progress",
+    "view": "ProjectProgressView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/milestones/",
+    "name": "project-site-milestone-list-create",
+    "view": "ProjectSiteMilestoneListCreateView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/tasks/",
+    "name": "project-task-list-create",
+    "view": "ProjectTaskListCreateView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/tasks/<int:task_id>/",
+    "name": "project-task-detail",
+    "view": "TaskDetailView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/issues/",
+    "name": "project-issue-list-create",
+    "view": "ProjectIssueListCreateView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/issues/<int:issue_id>/",
+    "name": "project-issue-detail",
+    "view": "IssueDetailView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/daily-logs/",
+    "name": "project-daily-log-list-create",
+    "view": "ProjectDailyLogListCreateView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/daily-logs/<int:log_id>/",
+    "name": "project-daily-log-detail",
+    "view": "DailyLogDetailView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/",
+    "name": "project-detail",
+    "view": "ProjectDetailView",
+    "module": "apps.projects.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PUT",
+        "action": "put"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/restore/",
+    "name": "project-restore",
+    "view": "ProjectRestoreView",
+    "module": "apps.projects.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanRestoreProjects"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/projects/<int:project_id>/permanent/",
+    "name": "project-permanent-delete",
+    "view": "ProjectPermanentDeleteView",
+    "module": "apps.projects.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/queries/<int:query_id>/",
+    "name": "query-detail",
+    "view": "QueryDetailView",
+    "module": "apps.projects.query_views",
+    "perm_classes": [
+      "IsAuthenticated"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PUT",
+        "action": "put"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/queries/<int:query_id>/status/",
+    "name": "query-status-update",
+    "view": "QueryStatusUpdateView",
+    "module": "apps.projects.query_views",
+    "perm_classes": [
+      "IsAuthenticated"
+    ],
+    "methods": [
+      {
+        "method": "PATCH",
+        "action": "patch"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/queries/<int:query_id>/comments/",
+    "name": "query-comment-list-create",
+    "view": "QueryCommentListCreateView",
+    "module": "apps.projects.query_views",
+    "perm_classes": [
+      "IsAuthenticated"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/queries/<int:query_id>/comments/<int:comment_id>/",
+    "name": "query-comment-detail",
+    "view": "QueryCommentDetailView",
+    "module": "apps.projects.query_views",
+    "perm_classes": [
+      "IsAuthenticated"
+    ],
+    "methods": [
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/categories/deleted/",
+    "name": "material-category-deleted-list",
+    "view": "MaterialCategoryDeletedListView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/categories/",
+    "name": "material-category-list-create",
+    "view": "MaterialCategoryListCreateView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/categories/<int:category_id>/restore/",
+    "name": "material-category-restore",
+    "view": "MaterialCategoryRestoreView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/categories/<int:category_id>/permanent/",
+    "name": "material-category-permanent-delete",
+    "view": "MaterialCategoryPermanentDeleteView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/categories/<int:category_id>/",
+    "name": "material-category-detail",
+    "view": "MaterialCategoryDetailView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/subcategories/deleted/",
+    "name": "material-subcategory-deleted-list",
+    "view": "MaterialSubcategoryDeletedListView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/subcategories/",
+    "name": "material-subcategory-list-create",
+    "view": "MaterialSubcategoryListCreateView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/subcategories/<int:subcategory_id>/restore/",
+    "name": "material-subcategory-restore",
+    "view": "MaterialSubcategoryRestoreView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/subcategories/<int:subcategory_id>/permanent/",
+    "name": "material-subcategory-permanent-delete",
+    "view": "MaterialSubcategoryPermanentDeleteView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/subcategories/<int:subcategory_id>/",
+    "name": "material-subcategory-detail",
+    "view": "MaterialSubcategoryDetailView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/deleted/",
+    "name": "material-deleted-list",
+    "view": "MaterialDeletedListView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/",
+    "name": "material-list-create",
+    "view": "MaterialListCreateView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/<int:material_id>/restore/",
+    "name": "material-restore",
+    "view": "MaterialRestoreView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/<int:material_id>/permanent/",
+    "name": "material-permanent-delete",
+    "view": "MaterialPermanentDeleteView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/materials/<int:material_id>/",
+    "name": "material-detail",
+    "view": "MaterialDetailView",
+    "module": "apps.materials.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/",
+    "name": "boq-list-create",
+    "view": "BoqListCreateView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/deleted/",
+    "name": "boq-deleted-list",
+    "view": "BoqDeletedListView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/<int:boq_id>/",
+    "name": "boq-detail",
+    "view": "BoqDetailView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/<int:boq_id>/restore/",
+    "name": "boq-restore",
+    "view": "BoqRestoreView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/<int:boq_id>/permanent/",
+    "name": "boq-permanent-delete",
+    "view": "BoqPermanentDeleteView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/<int:boq_id>/floors/",
+    "name": "boq-floor-list-create",
+    "view": "BoqFloorAreaListCreateView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/floors/<int:floor_id>/",
+    "name": "boq-floor-detail",
+    "view": "BoqFloorAreaDetailView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/floors/<int:floor_id>/categories/",
+    "name": "boq-category-list-create",
+    "view": "BoqCategoryListCreateView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/categories/<int:category_id>/",
+    "name": "boq-category-detail",
+    "view": "BoqCategoryDetailView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/categories/<int:category_id>/items/",
+    "name": "boq-item-list-create",
+    "view": "BoqItemListCreateView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/boq/items/<int:item_id>/",
+    "name": "boq-item-detail",
+    "view": "BoqItemDetailView",
+    "module": "apps.boq.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/designs/",
+    "name": "design-list-create",
+    "view": "DesignListCreateView",
+    "module": "apps.designs.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/designs/deleted/",
+    "name": "design-deleted-list",
+    "view": "DesignDeletedListView",
+    "module": "apps.designs.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/designs/<int:design_id>/",
+    "name": "design-detail",
+    "view": "DesignDetailView",
+    "module": "apps.designs.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/designs/<int:design_id>",
+    "name": "design-detail-no-slash",
+    "view": "DesignDetailView",
+    "module": "apps.designs.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/designs/<int:design_id>/restore/",
+    "name": "design-restore",
+    "view": "DesignRestoreView",
+    "module": "apps.designs.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/designs/<int:design_id>/permanent/",
+    "name": "design-permanent-delete",
+    "view": "DesignPermanentDeleteView",
+    "module": "apps.designs.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/documents/",
+    "name": "document-list-create",
+    "view": "DocumentListCreateView",
+    "module": "apps.documents.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/documents/deleted/",
+    "name": "document-deleted-list",
+    "view": "DocumentDeletedListView",
+    "module": "apps.documents.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/documents/<int:document_id>/",
+    "name": "document-detail",
+    "view": "DocumentDetailView",
+    "module": "apps.documents.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/documents/<int:document_id>/restore/",
+    "name": "document-restore",
+    "view": "DocumentRestoreView",
+    "module": "apps.documents.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/documents/<int:document_id>/permanent/",
+    "name": "document-permanent-delete",
+    "view": "DocumentPermanentDeleteView",
+    "module": "apps.documents.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/",
+    "name": "quotation-list-create",
+    "view": "QuotationListCreateView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/deleted/",
+    "name": "quotation-deleted-list",
+    "view": "QuotationDeletedListView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/<int:quotation_id>/",
+    "name": "quotation-detail",
+    "view": "QuotationDetailView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/<int:quotation_id>/restore/",
+    "name": "quotation-restore",
+    "view": "QuotationRestoreView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/<int:quotation_id>/permanent/",
+    "name": "quotation-permanent-delete",
+    "view": "QuotationPermanentDeleteView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/<int:quotation_id>/versions/",
+    "name": "quotation-version-list-create",
+    "view": "QuotationVersionListCreateView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/versions/<int:version_id>/",
+    "name": "quotation-version-detail",
+    "view": "QuotationVersionDetailView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/versions/<int:version_id>/line-items/",
+    "name": "quotation-line-item-list-create",
+    "view": "QuotationLineItemListCreateView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/versions/<int:version_id>/line-items/<int:line_item_id>/",
+    "name": "quotation-line-item-detail",
+    "view": "QuotationLineItemDetailView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PUT",
+        "action": "put"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/line-items/<int:line_item_id>/",
+    "name": "quotation-line-item-direct-detail",
+    "view": "QuotationLineItemDetailView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PUT",
+        "action": "put"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/versions/<int:version_id>/freeze/",
+    "name": "quotation-version-freeze",
+    "view": "QuotationVersionFreezeView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/quotations/versions/<int:version_id>/generate-pdf/",
+    "name": "quotation-version-generate-pdf",
+    "view": "QuotationGeneratePdfView",
+    "module": "apps.quotations.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/calendar/events/",
+    "name": "calendar-event-list-create",
+    "view": "CalendarEventListCreateView",
+    "module": "apps.calendar.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/calendar/events/<int:event_id>/",
+    "name": "calendar-event-detail",
+    "view": "CalendarEventDetailView",
+    "module": "apps.calendar.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/calendar/milestones/",
+    "name": "project-milestone-list-create",
+    "view": "ProjectMilestoneListCreateView",
+    "module": "apps.calendar.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/calendar/milestones/<int:milestone_id>/",
+    "name": "project-milestone-detail",
+    "view": "ProjectMilestoneDetailView",
+    "module": "apps.calendar.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/calendar/upcoming/",
+    "name": "calendar-upcoming-events",
+    "view": "UpcomingCalendarEventsView",
+    "module": "apps.calendar.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/dashboard/",
+    "name": "dashboard",
+    "view": "DashboardView",
+    "module": "apps.dashboard.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminOrClientReadOnly"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/invoices/",
+    "name": "invoice-list",
+    "view": "InvoiceListView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/invoices/deleted/",
+    "name": "invoice-deleted-list",
+    "view": "InvoiceDeletedListView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/invoices/<int:invoice_id>/",
+    "name": "invoice-detail",
+    "view": "InvoiceDetailView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/invoices/<int:invoice_id>/restore/",
+    "name": "invoice-restore",
+    "view": "InvoiceRestoreView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/invoices/<int:invoice_id>/permanent/",
+    "name": "invoice-permanent-delete",
+    "view": "InvoicePermanentDeleteView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/expenses/",
+    "name": "expense-list",
+    "view": "ExpenseListView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/expenses/deleted/",
+    "name": "expense-deleted-list",
+    "view": "ExpenseDeletedListView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/expenses/<int:expense_id>/",
+    "name": "expense-detail",
+    "view": "ExpenseDetailView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/expenses/<int:expense_id>/restore/",
+    "name": "expense-restore",
+    "view": "ExpenseRestoreView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/expenses/<int:expense_id>/permanent/",
+    "name": "expense-permanent-delete",
+    "view": "ExpensePermanentDeleteView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/payments/",
+    "name": "payment-list",
+    "view": "PaymentListView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/payments/deleted/",
+    "name": "payment-deleted-list",
+    "view": "PaymentDeletedListView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/payments/<int:payment_id>/",
+    "name": "payment-detail",
+    "view": "PaymentDetailView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/payments/<int:payment_id>/restore/",
+    "name": "payment-restore",
+    "view": "PaymentRestoreView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/payments/<int:payment_id>/permanent/",
+    "name": "payment-permanent-delete",
+    "view": "PaymentPermanentDeleteView",
+    "module": "apps.projects.finance_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser",
+      "CanPermanentlyDeleteRecords"
+    ],
+    "methods": [
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/milestones/",
+    "name": "site-milestone-list-create",
+    "view": "SiteMilestoneListCreateView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/milestones/<int:milestone_id>/",
+    "name": "site-milestone-detail",
+    "view": "SiteMilestoneDetailView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/tasks/<int:task_id>/",
+    "name": "task-detail",
+    "view": "TaskDetailView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/issues/<int:issue_id>/",
+    "name": "issue-detail",
+    "view": "IssueDetailView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/daily-logs/<int:log_id>/",
+    "name": "daily-log-detail",
+    "view": "DailyLogDetailView",
+    "module": "apps.projects.site_progress_views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      },
+      {
+        "method": "DELETE",
+        "action": "delete"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/reports/",
+    "name": "report-root",
+    "view": "ReportRootView",
+    "module": "apps.dashboard.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/reports/summary/",
+    "name": "report-summary",
+    "view": "ReportRootView",
+    "module": "apps.dashboard.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/reports/types/",
+    "name": "report-types",
+    "view": "ReportTypesView",
+    "module": "apps.dashboard.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/reports/project-summary/",
+    "name": "report-project-summary",
+    "view": "ProjectSummaryReportView",
+    "module": "apps.dashboard.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/reports/boq-summary/",
+    "name": "report-boq-summary",
+    "view": "BoqSummaryReportView",
+    "module": "apps.dashboard.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/reports/financial-summary/",
+    "name": "report-financial-summary",
+    "view": "FinancialSummaryReportView",
+    "module": "apps.dashboard.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/reports/client-portfolio/",
+    "name": "report-client-portfolio",
+    "view": "ClientPortfolioReportView",
+    "module": "apps.dashboard.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/reports/<str:report_type>/generate-pdf/",
+    "name": "report-generate-pdf",
+    "view": "ReportGeneratePdfView",
+    "module": "apps.dashboard.views",
+    "perm_classes": [
+      "IsAuthenticated",
+      "IsAdminUser"
+    ],
+    "methods": [
+      {
+        "method": "POST",
+        "action": "post"
+      }
+    ],
+    "is_api": true
+  },
+  {
+    "url": "api/settings/",
+    "name": "settings",
+    "view": "SettingsView",
+    "module": "apps.configuration.views",
+    "perm_classes": [
+      "AllowAny"
+    ],
+    "methods": [
+      {
+        "method": "GET",
+        "action": "get"
+      },
+      {
+        "method": "PATCH",
+        "action": "patch"
+      }
+    ],
+    "is_api": true
+  }
+]

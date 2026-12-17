@@ -1,0 +1,82 @@
+[
+  {
+    "mock_id": "ce-1",
+    "project_mock_id": "proj-skyline-villa",
+    "event_type": "client_meeting",
+    "title": "Interior finishes review",
+    "event_date": "2026-06-28",
+    "start_time": "11:00:00",
+    "location": "Bandra West, Mumbai",
+    "description": "Discussed marble alternatives for master bath. Client open to Indian Makrana at 40% savings."
+  },
+  {
+    "mock_id": "ce-2",
+    "project_mock_id": "proj-aurora-office",
+    "event_type": "client_meeting",
+    "title": "Open plan layout review",
+    "event_date": "2026-06-26",
+    "start_time": "15:00:00",
+    "location": "BKC, Mumbai",
+    "description": "TechCorp facilities team reviewed v1.5. Minor workstation density changes requested."
+  },
+  {
+    "mock_id": "ce-3",
+    "project_mock_id": "proj-royal-banquet",
+    "event_type": "client_meeting",
+    "title": "Concept presentation",
+    "event_date": "2026-06-28",
+    "start_time": "11:00:00",
+    "location": "Jubilee Hills, Hyderabad",
+    "description": "Concept presentation for Royal Banquet Hall with hospitality client team."
+  },
+  {
+    "mock_id": "ce-4",
+    "project_mock_id": "proj-aurora-office",
+    "event_type": "client_meeting",
+    "title": "Client presentation — open plan layout",
+    "event_date": "2026-07-05",
+    "start_time": "11:00:00",
+    "location": "BKC, Mumbai",
+    "description": "Open plan layout v1.5 review with TechCorp facilities team."
+  },
+  {
+    "mock_id": "comm-2",
+    "project_mock_id": "proj-mehta-kitchen",
+    "event_type": "client_meeting",
+    "title": "Kitchen quote feedback",
+    "event_date": "2026-06-25",
+    "start_time": "10:00:00",
+    "location": "Juhu, Mumbai",
+    "description": "Rajesh requested Hafele hardware upgrade. Revised quote v2 prepared."
+  },
+  {
+    "mock_id": "comm-3",
+    "project_mock_id": "proj-skyline-villa",
+    "event_type": "client_meeting",
+    "title": "Drawing approval — Ground floor",
+    "event_date": "2026-06-20",
+    "start_time": "14:00:00",
+    "location": "Bandra West, Mumbai",
+    "description": "Ground floor plan v2.3 approved with minor notes on utility layout."
+  },
+  {
+    "mock_id": "comm-4",
+    "project_mock_id": "proj-skyline-villa",
+    "event_type": "client_meeting",
+    "title": "Budget discussion",
+    "event_date": "2026-06-15",
+    "start_time": "11:30:00",
+    "location": "Bandra West, Mumbai",
+    "description": "Reviewed overall project budget. Agreed to value-engineer lighting package."
+  },
+  {
+    "mock_id": "comm-5",
+    "project_mock_id": "proj-emerald-retail",
+    "event_type": "client_meeting",
+    "title": "MEP drawing submission",
+    "event_date": "2026-06-27",
+    "start_time": "16:00:00",
+    "location": "CG Road, Ahmedabad",
+    "description": "Consultant drawings shared for PMC review. Awaiting stamp."
+  }
+]

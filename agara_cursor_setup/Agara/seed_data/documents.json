@@ -1,0 +1,66 @@
+[
+  {
+    "mock_id": "doc-1",
+    "project_mock_id": "proj-skyline-villa",
+    "name": "Interior Contract — Mehta Family",
+    "frontend_type": "contract",
+    "file_size": 2516582,
+    "updated_at": "2026-06-01"
+  },
+  {
+    "mock_id": "doc-2",
+    "project_mock_id": "proj-skyline-villa",
+    "name": "PMC Submission Checklist",
+    "frontend_type": "report",
+    "file_size": 911360,
+    "updated_at": "2026-06-18"
+  },
+  {
+    "mock_id": "doc-3",
+    "project_mock_id": "proj-emerald-retail",
+    "name": "MEP Consultant Report",
+    "frontend_type": "report",
+    "file_size": 4299161,
+    "updated_at": "2026-06-27"
+  },
+  {
+    "mock_id": "doc-4",
+    "project_mock_id": "proj-aurora-office",
+    "name": "Space Planning Specification",
+    "frontend_type": "specification",
+    "file_size": 1258291,
+    "updated_at": "2026-06-22"
+  },
+  {
+    "mock_id": "doc-5",
+    "project_mock_id": "proj-lakeside-residence",
+    "name": "Structural Drawing Set",
+    "frontend_type": "drawing",
+    "file_size": 13421772,
+    "updated_at": "2026-06-28"
+  },
+  {
+    "mock_id": "doc-6",
+    "project_mock_id": "proj-mehta-kitchen",
+    "name": "Kitchen Renovation Agreement",
+    "frontend_type": "contract",
+    "file_size": 1887436,
+    "updated_at": "2026-05-15"
+  },
+  {
+    "mock_id": "doc-7",
+    "project_mock_id": "proj-kapoor-showroom",
+    "name": "Showroom Fit-out Contract",
+    "frontend_type": "contract",
+    "file_size": 3145728,
+    "updated_at": "2026-06-10"
+  },
+  {
+    "mock_id": "doc-8",
+    "project_mock_id": "proj-royal-banquet",
+    "name": "Architectural Consultancy Agreement",
+    "frontend_type": "contract",
+    "file_size": 2097152,
+    "updated_at": "2026-06-12"
+  }
+]

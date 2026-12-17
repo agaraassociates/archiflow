@@ -1,0 +1,218 @@
+[
+  {
+    "mock_id": "exp-skyline-1",
+    "project_mock_id": "proj-skyline-villa",
+    "category": "Materials",
+    "description": "Italian marble and vitrified tiles procurement",
+    "amount": "1850000.00",
+    "expense_date": "2026-05-15"
+  },
+  {
+    "mock_id": "exp-skyline-2",
+    "project_mock_id": "proj-skyline-villa",
+    "category": "Labour",
+    "description": "Interior finishes contractor — Phase 1",
+    "amount": "1420000.00",
+    "expense_date": "2026-06-01"
+  },
+  {
+    "mock_id": "exp-skyline-3",
+    "project_mock_id": "proj-skyline-villa",
+    "category": "Fixtures",
+    "description": "Modular kitchen and sanitary fittings",
+    "amount": "980000.00",
+    "expense_date": "2026-06-18"
+  },
+  {
+    "mock_id": "exp-skyline-4",
+    "project_mock_id": "proj-skyline-villa",
+    "category": "Electrical",
+    "description": "Electrical wiring, fixtures and smart lighting",
+    "amount": "980000.00",
+    "expense_date": "2026-06-25"
+  },
+  {
+    "mock_id": "exp-lakeside-1",
+    "project_mock_id": "proj-lakeside-residence",
+    "category": "Civil",
+    "description": "Raft foundation and excavation works",
+    "amount": "1650000.00",
+    "expense_date": "2026-04-20"
+  },
+  {
+    "mock_id": "exp-lakeside-2",
+    "project_mock_id": "proj-lakeside-residence",
+    "category": "Structure",
+    "description": "RCC frame — ground floor columns and slabs",
+    "amount": "1450000.00",
+    "expense_date": "2026-05-28"
+  },
+  {
+    "mock_id": "exp-lakeside-3",
+    "project_mock_id": "proj-lakeside-residence",
+    "category": "Labour",
+    "description": "Site mobilization and contractor advance",
+    "amount": "700000.00",
+    "expense_date": "2026-04-05"
+  },
+  {
+    "mock_id": "exp-aurora-1",
+    "project_mock_id": "proj-aurora-office",
+    "category": "Consultancy",
+    "description": "Space planning and MEP consultant fees",
+    "amount": "850000.00",
+    "expense_date": "2026-03-10"
+  },
+  {
+    "mock_id": "exp-aurora-2",
+    "project_mock_id": "proj-aurora-office",
+    "category": "Design",
+    "description": "3D visualization and CAD documentation",
+    "amount": "620000.00",
+    "expense_date": "2026-05-05"
+  },
+  {
+    "mock_id": "exp-aurora-3",
+    "project_mock_id": "proj-aurora-office",
+    "category": "Materials",
+    "description": "Sample boards and mock-up finishes",
+    "amount": "1730000.00",
+    "expense_date": "2026-06-12"
+  },
+  {
+    "mock_id": "exp-emerald-1",
+    "project_mock_id": "proj-emerald-retail",
+    "category": "Materials",
+    "description": "Display units and retail fixtures",
+    "amount": "980000.00",
+    "expense_date": "2026-05-20"
+  },
+  {
+    "mock_id": "exp-emerald-2",
+    "project_mock_id": "proj-emerald-retail",
+    "category": "MEP",
+    "description": "Electrical and HVAC rough-in",
+    "amount": "720000.00",
+    "expense_date": "2026-06-08"
+  },
+  {
+    "mock_id": "exp-emerald-3",
+    "project_mock_id": "proj-emerald-retail",
+    "category": "Finishes",
+    "description": "Flooring, paint and signage package",
+    "amount": "400000.00",
+    "expense_date": "2026-06-22"
+  },
+  {
+    "mock_id": "exp-zen-1",
+    "project_mock_id": "proj-zen-penthouse",
+    "category": "Design",
+    "description": "Concept design and mood board development",
+    "amount": "680000.00",
+    "expense_date": "2026-04-15"
+  },
+  {
+    "mock_id": "exp-zen-2",
+    "project_mock_id": "proj-zen-penthouse",
+    "category": "Consultancy",
+    "description": "Structural review for rooftop garden",
+    "amount": "420000.00",
+    "expense_date": "2026-05-18"
+  },
+  {
+    "mock_id": "exp-zen-3",
+    "project_mock_id": "proj-zen-penthouse",
+    "category": "Materials",
+    "description": "Japanese-inspired finish samples",
+    "amount": "700000.00",
+    "expense_date": "2026-06-10"
+  },
+  {
+    "mock_id": "exp-royal-1",
+    "project_mock_id": "proj-royal-banquet",
+    "category": "Consultancy",
+    "description": "Architectural concept and feasibility study",
+    "amount": "450000.00",
+    "expense_date": "2026-05-25"
+  },
+  {
+    "mock_id": "exp-royal-2",
+    "project_mock_id": "proj-royal-banquet",
+    "category": "Design",
+    "description": "Presentation boards and 3D massing study",
+    "amount": "350000.00",
+    "expense_date": "2026-06-12"
+  },
+  {
+    "mock_id": "exp-kapoor-1",
+    "project_mock_id": "proj-kapoor-showroom",
+    "category": "Materials",
+    "description": "Fabric display systems and lighting",
+    "amount": "1450000.00",
+    "expense_date": "2026-04-10"
+  },
+  {
+    "mock_id": "exp-kapoor-2",
+    "project_mock_id": "proj-kapoor-showroom",
+    "category": "Labour",
+    "description": "Showroom fit-out and installation",
+    "amount": "1200000.00",
+    "expense_date": "2026-05-22"
+  },
+  {
+    "mock_id": "exp-kapoor-3",
+    "project_mock_id": "proj-kapoor-showroom",
+    "category": "Finishes",
+    "description": "Consultation lounge and flooring package",
+    "amount": "750000.00",
+    "expense_date": "2026-06-05"
+  },
+  {
+    "mock_id": "exp-mehta-1",
+    "project_mock_id": "proj-mehta-kitchen",
+    "category": "Materials",
+    "description": "Italian modular kitchen and quartz countertop",
+    "amount": "980000.00",
+    "expense_date": "2026-03-20"
+  },
+  {
+    "mock_id": "exp-mehta-2",
+    "project_mock_id": "proj-mehta-kitchen",
+    "category": "Appliances",
+    "description": "Built-in appliances package",
+    "amount": "420000.00",
+    "expense_date": "2026-05-01"
+  },
+  {
+    "mock_id": "exp-mehta-3",
+    "project_mock_id": "proj-mehta-kitchen",
+    "category": "Civil",
+    "description": "Plumbing rerouting and civil modifications",
+    "amount": "550000.00",
+    "expense_date": "2026-06-08"
+  },
+  {
+    "mock_id": "exp-green-1",
+    "project_mock_id": "proj-green-cafe",
+    "category": "Materials",
+    "description": "Sustainable finishes and indoor garden setup",
+    "amount": "920000.00",
+    "expense_date": "2026-02-15"
+  },
+  {
+    "mock_id": "exp-green-2",
+    "project_mock_id": "proj-green-cafe",
+    "category": "Furniture",
+    "description": "Café seating and service counter",
+    "amount": "680000.00",
+    "expense_date": "2026-03-20"
+  },
+  {
+    "mock_id": "exp-green-3",
+    "project_mock_id": "proj-green-cafe",
+    "category": "MEP",
+    "description": "Kitchen equipment and ventilation",
+    "amount": "450000.00",
+    "expense_date": "2026-04-05"
+  }
+]

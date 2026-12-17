@@ -1,0 +1,68 @@
+[
+  {
+    "mock_id": "client-mehta",
+    "name": "Rajesh & Priya Mehta",
+    "email": "rajesh.mehta@gmail.com",
+    "phone": "+91 98200 12345",
+    "company": "Mehta Family Trust",
+    "gstin": "27AABCM1234F1Z5",
+    "city": "Mumbai",
+    "type": "Residential",
+    "notes": "Prefers contemporary minimal design. Budget-conscious on finishes."
+  },
+  {
+    "mock_id": "client-kapoor",
+    "name": "Vikram Kapoor",
+    "email": "vikram@kapoortextiles.com",
+    "phone": "+91 98765 43210",
+    "company": "Kapoor Textiles Pvt Ltd",
+    "gstin": "29AABCK5678G1Z2",
+    "city": "Bangalore",
+    "type": "Commercial",
+    "notes": ""
+  },
+  {
+    "mock_id": "client-sharma",
+    "name": "Anita Sharma",
+    "email": "anita.sharma@outlook.com",
+    "phone": "+91 97654 32109",
+    "company": "",
+    "gstin": "",
+    "city": "Pune",
+    "type": "Residential",
+    "notes": ""
+  },
+  {
+    "mock_id": "client-reddy",
+    "name": "Srinivas Reddy",
+    "email": "sr@reddyhospitality.com",
+    "phone": "+91 98450 67890",
+    "company": "Reddy Hospitality Group",
+    "gstin": "36AABCR9012H1Z8",
+    "city": "Hyderabad",
+    "type": "Hospitality",
+    "notes": ""
+  },
+  {
+    "mock_id": "client-patel",
+    "name": "Nisha Patel",
+    "email": "nisha@patelretail.in",
+    "phone": "+91 99250 11223",
+    "company": "Patel Retail Chain",
+    "gstin": "24AABCP3456I1Z1",
+    "city": "Ahmedabad",
+    "type": "Retail",
+    "notes": ""
+  },
+  {
+    "mock_id": "client-desai",
+    "name": "Kiran Desai",
+    "email": "kiran.desai@techcorp.io",
+    "phone": "+91 99887 76655",
+    "company": "TechCorp India",
+    "gstin": "27AABCT7890J1Z3",
+    "city": "Mumbai",
+    "type": "Office",
+    "notes": ""
+  }
+]

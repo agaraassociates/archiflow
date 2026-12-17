@@ -1,0 +1,72 @@
+[
+  {
+    "mock_id": "quote-skyline-int",
+    "project_mock_id": "proj-skyline-villa",
+    "title": "Interior Finishes Package",
+    "frontend_status": "sent",
+    "tax_rate": "18.00",
+    "versions": [
+      {
+        "revision_notes": "Initial estimate",
+        "amount": "2980000.00"
+      },
+      {
+        "revision_notes": "Added premium marble in master bath",
+        "amount": "3150000.00"
+      },
+      {
+        "revision_notes": "Updated lighting package to smart home",
+        "amount": "3240000.00"
+      }
+    ],
+    "line_items": [
+      {"description": "Living & Dining Finishes", "amount": "980000"},
+      {"description": "Master Bedroom Suite", "amount": "720000"},
+      {"description": "Kitchen & Utility", "amount": "650000"},
+      {"description": "Bathrooms (3 nos)", "amount": "540000"},
+      {"description": "Electrical & Lighting", "amount": "350000"}
+    ]
+  },
+  {
+    "mock_id": "quote-mehta-kitchen",
+    "project_mock_id": "proj-mehta-kitchen",
+    "title": "Kitchen Renovation",
+    "frontend_status": "sent",
+    "tax_rate": "18.00",
+    "versions": [
+      {
+        "revision_notes": "Initial kitchen quote",
+        "amount": "1720000.00"
+      },
+      {
+        "revision_notes": "Upgraded to Hafele hardware",
+        "amount": "1850000.00"
+      }
+    ],
+    "line_items": [
+      {"description": "Modular Kitchen", "amount": "950000"},
+      {"description": "Countertop & Backsplash", "amount": "280000"},
+      {"description": "Appliances Package", "amount": "420000"},
+      {"description": "Civil & Plumbing", "amount": "200000"}
+    ]
+  },
+  {
+    "mock_id": "quote-lakeside-civil",
+    "project_mock_id": "proj-lakeside-residence",
+    "title": "Civil & Structural Package",
+    "frontend_status": "sent",
+    "tax_rate": "18.00",
+    "versions": [
+      {
+        "revision_notes": "Structural estimate based on consultant drawings",
+        "amount": "19209000.00"
+      }
+    ],
+    "line_items": [
+      {"description": "Raft Foundation", "amount": "2025000"},
+      {"description": "RCC Frame & Superstructure", "amount": "13320000"},
+      {"description": "Brick & Block Masonry", "amount": "840000"},
+      {"description": "Basic Internal Finishes", "amount": "3024000"}
+    ]
+  }
+]

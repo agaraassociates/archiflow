@@ -1,0 +1,74 @@
+[
+  {
+    "mock_id": "drw-1",
+    "project_mock_id": "proj-skyline-villa",
+    "name": "Ground Floor Plan",
+    "frontend_type": "floor_plan",
+    "frontend_status": "approved",
+    "version": "v2.3",
+    "updated_at": "2026-06-28"
+  },
+  {
+    "mock_id": "drw-2",
+    "project_mock_id": "proj-skyline-villa",
+    "name": "First Floor Plan",
+    "frontend_type": "floor_plan",
+    "frontend_status": "pending_client",
+    "version": "v2.1",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "mock_id": "drw-3",
+    "project_mock_id": "proj-skyline-villa",
+    "name": "Living Room 3D Render",
+    "frontend_type": "3d_render",
+    "frontend_status": "review",
+    "version": "v3.0",
+    "updated_at": "2026-06-29"
+  },
+  {
+    "mock_id": "drw-4",
+    "project_mock_id": "proj-skyline-villa",
+    "name": "Interior Mood Board",
+    "frontend_type": "mood_board",
+    "frontend_status": "approved",
+    "version": "v1.2",
+    "updated_at": "2026-06-20"
+  },
+  {
+    "mock_id": "drw-5",
+    "project_mock_id": "proj-zen-penthouse",
+    "name": "Penthouse Layout",
+    "frontend_type": "floor_plan",
+    "frontend_status": "draft",
+    "version": "v1.0",
+    "updated_at": "2026-06-22"
+  },
+  {
+    "mock_id": "drw-6",
+    "project_mock_id": "proj-aurora-office",
+    "name": "Open Plan Layout",
+    "frontend_type": "cad",
+    "frontend_status": "review",
+    "version": "v1.5",
+    "updated_at": "2026-06-27"
+  },
+  {
+    "mock_id": "drw-7",
+    "project_mock_id": "proj-emerald-retail",
+    "name": "MEP Submission Package",
+    "frontend_type": "cad",
+    "frontend_status": "review",
+    "version": "v1.0",
+    "updated_at": "2026-06-27"
+  },
+  {
+    "mock_id": "drw-8",
+    "project_mock_id": "proj-zen-penthouse",
+    "name": "Living Room 3D Render",
+    "frontend_type": "3d_render",
+    "frontend_status": "review",
+    "version": "v3.0",
+    "updated_at": "2026-06-28"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "mock_id": "boq-skyline-gf",
+    "project_mock_id": "proj-skyline-villa",
+    "title": "Ground Floor — Civil & Finishes",
+    "items": [
+      {"room": "Living Room", "item": "Vitrified flooring 600x600", "quantity": "450", "unit": "sqft", "rate": "78"},
+      {"room": "Living Room", "item": "False ceiling with cove lighting", "quantity": "380", "unit": "sqft", "rate": "145"},
+      {"room": "Living Room", "item": "Wall paint — Royale Emulsion", "quantity": "920", "unit": "sqft", "rate": "28"},
+      {"room": "Master Bedroom", "item": "Engineered wood flooring", "quantity": "280", "unit": "sqft", "rate": "185"},
+      {"room": "Master Bedroom", "item": "Wardrobe — premium laminate", "quantity": "1", "unit": "lot", "rate": "185000"},
+      {"room": "Kitchen", "item": "Modular kitchen — acrylic finish", "quantity": "1", "unit": "lot", "rate": "420000"},
+      {"room": "Kitchen", "item": "Quartz countertop", "quantity": "42", "unit": "sqft", "rate": "3200"},
+      {"room": "Bathrooms", "item": "Wall & floor tiles", "quantity": "680", "unit": "sqft", "rate": "95"},
+      {"room": "Bathrooms", "item": "Sanitary fittings — premium", "quantity": "3", "unit": "set", "rate": "85000"},
+      {"room": "General", "item": "Electrical wiring & fixtures", "quantity": "1", "unit": "lot", "rate": "320000"}
+    ]
+  },
+  {
+    "mock_id": "boq-lakeside-civil",
+    "project_mock_id": "proj-lakeside-residence",
+    "title": "Civil & Structural — 3 Floor Villa",
+    "items": [
+      {"room": "Foundation", "item": "Raft foundation — 4500 sqft plot", "quantity": "4500", "unit": "sqft", "rate": "450"},
+      {"room": "Structure", "item": "RCC frame — 7200 sqft built-up", "quantity": "7200", "unit": "sqft", "rate": "1850"},
+      {"room": "Masonry", "item": "Brick/block work per floor", "quantity": "3", "unit": "floor", "rate": "280000"},
+      {"room": "Finishes", "item": "Basic internal finishes", "quantity": "7200", "unit": "sqft", "rate": "420"}
+    ]
+  },
+  {
+    "mock_id": "boq-mehta-kitchen",
+    "project_mock_id": "proj-mehta-kitchen",
+    "title": "Kitchen Modular & Civil Work",
+    "items": [
+      {"room": "Kitchen", "item": "Modular Kitchen — Acrylic finish with Hafele fittings", "quantity": "1", "unit": "lot", "rate": "950000"},
+      {"room": "Kitchen", "item": "Countertop & Backsplash — Quartz and designer tiles", "quantity": "1", "unit": "lot", "rate": "280000"},
+      {"room": "Kitchen", "item": "Appliances Package — Hob, chimney, built-in oven", "quantity": "1", "unit": "set", "rate": "420000"},
+      {"room": "Kitchen", "item": "Civil & Plumbing Modifications", "quantity": "1", "unit": "lot", "rate": "200000"}
+    ]
+  }
+]

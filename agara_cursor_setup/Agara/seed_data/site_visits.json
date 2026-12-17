@@ -1,0 +1,47 @@
+[
+  {
+    "mock_id": "sv-1",
+    "project_mock_id": "proj-skyline-villa",
+    "event_date": "2026-07-01",
+    "start_time": "10:00:00",
+    "location": "Bandra West, Mumbai",
+    "title": "Interior finishes inspection",
+    "description": "Interior finishes inspection"
+  },
+  {
+    "mock_id": "sv-2",
+    "project_mock_id": "proj-emerald-retail",
+    "event_date": "2026-07-03",
+    "start_time": "14:00:00",
+    "location": "CG Road, Ahmedabad",
+    "title": "MEP final inspection",
+    "description": "MEP final inspection"
+  },
+  {
+    "mock_id": "sv-3",
+    "project_mock_id": "proj-mehta-kitchen",
+    "event_date": "2026-07-05",
+    "start_time": "11:00:00",
+    "location": "Juhu, Mumbai",
+    "title": "Modular kitchen installation check",
+    "description": "Modular kitchen installation check"
+  },
+  {
+    "mock_id": "sv-4",
+    "project_mock_id": "proj-aurora-office",
+    "event_date": "2026-07-08",
+    "start_time": "15:00:00",
+    "location": "BKC, Mumbai",
+    "title": "Design development review",
+    "description": "Design development review"
+  },
+  {
+    "mock_id": "sv-5",
+    "project_mock_id": "proj-lakeside-residence",
+    "event_date": "2026-07-01",
+    "start_time": "15:30:00",
+    "location": "Baner, Pune",
+    "title": "Site Visit — Lakeside Residence",
+    "description": "Structural consultant site visit with Patil Constructions"
+  }
+]
