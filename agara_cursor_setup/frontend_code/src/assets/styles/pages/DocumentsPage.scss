@@ -1,0 +1,491 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+@use "app-page-common" as *;
+
+.documents-page {
+  @include page-root;
+
+  &__grid {
+    display: grid;
+    gap: $space-4;
+    grid-template-columns: 1fr;
+
+    @media (min-width: 640px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (min-width: 1080px) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    @media (min-width: 1600px) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: $color-card;
+    border: 1px solid $color-border;
+    border-radius: $radius-xl;
+    transition: border-color $transition-fast, box-shadow $transition-fast, transform $transition-fast;
+
+    &:hover {
+      border-color: hsl-alpha($primary-h, 0.35);
+      box-shadow: $shadow-sm;
+      transform: translateY(-1px);
+    }
+
+    &--deleted {
+      background-color: hsl-alpha($muted-h, 0.04);
+      border-style: dashed;
+    }
+  }
+
+  &__card-content {
+    padding: $space-4 $space-5;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: $space-3_5;
+  }
+
+  /* Section A — Document Information */
+  &__section-info {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-3;
+    width: 100%;
+  }
+
+  &__icon-wrap {
+    display: flex;
+    height: 2.5rem;
+    width: 2.5rem;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: $radius-lg;
+    background-color: hsl-alpha($primary-h, 0.1);
+    color: $color-primary;
+
+    &--deleted {
+      background-color: hsl-alpha($muted-h, 0.15);
+      color: $color-muted-foreground;
+    }
+  }
+
+  &__icon {
+    @include icon-md;
+    color: currentColor;
+  }
+
+  &__header-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  &__title-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: $space-2;
+  }
+
+  &__name {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: $color-foreground;
+    line-height: 1.35;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    word-break: break-word;
+  }
+
+  &__type-badge {
+    @include badge-xs;
+    @include badge-capitalize;
+    flex-shrink: 0;
+    align-self: flex-start;
+    font-size: 10px;
+    font-weight: 500;
+    padding: 0.1rem 0.4rem;
+    color: $color-muted-foreground;
+    border-color: hsl-alpha($foreground-h, 0.14);
+    background-color: hsl-alpha($foreground-h, 0.03);
+  }
+
+  &__project {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+    margin: 0;
+    @include text-truncate;
+  }
+
+  /* Section B — Metadata */
+  &__section-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: $space-2;
+    padding: $space-2 $space-2_5;
+    background-color: hsl-alpha($foreground-h, 0.025);
+    border: 1px solid hsl-alpha($foreground-h, 0.06);
+    border-radius: $radius-md;
+    font-size: 0.75rem;
+  }
+
+  &__meta-badge-wrap {
+    display: flex;
+    align-items: center;
+    gap: $space-1_5;
+  }
+
+  &__visibility-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1;
+    padding: 0.2rem 0.55rem;
+    border-radius: $radius-full;
+    white-space: nowrap;
+
+    &--internal {
+      color: $color-muted-foreground;
+      border-color: hsl-alpha($foreground-h, 0.18);
+      background-color: hsl-alpha($foreground-h, 0.05);
+    }
+
+    &--client {
+      color: var(--color-success, #2e7d32);
+      border-color: rgba(46, 125, 50, 0.35);
+      background-color: rgba(46, 125, 50, 0.08);
+    }
+  }
+
+  &__visibility-dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+
+    .documents-page__visibility-badge--internal & {
+      background-color: $color-muted-foreground;
+    }
+
+    .documents-page__visibility-badge--client & {
+      background-color: var(--color-success, #2e7d32);
+    }
+  }
+
+  &__meta-stats {
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-size: 11px;
+    color: $color-muted-foreground;
+    white-space: nowrap;
+    margin-left: auto;
+  }
+
+  &__meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    white-space: nowrap;
+  }
+
+  &__meta-icon {
+    color: $color-muted-foreground;
+    opacity: 0.8;
+  }
+
+  &__meta-divider {
+    color: hsl-alpha($foreground-h, 0.25);
+  }
+
+  /* Section C — Actions */
+  &__section-actions {
+    margin-top: auto;
+    padding-top: $space-3;
+    border-top: 1px solid hsl-alpha($foreground-h, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+    flex-wrap: wrap;
+  }
+
+  &__actions-group {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    flex-wrap: wrap;
+
+    &--end {
+      margin-left: auto;
+    }
+  }
+
+  &__tabs {
+    margin-bottom: $space-4;
+  }
+
+  &__tab-count {
+    margin-left: $space-1_5;
+    font-size: 0.75rem;
+    padding: 0.1rem 0.4rem;
+    border-radius: $radius-full;
+    background-color: hsl-alpha($foreground-h, 0.08);
+  }
+
+  &__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-1_5;
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: $space-1_5 $space-3;
+    height: 2rem;
+    border-radius: $radius-md;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color $transition-fast, color $transition-fast, border-color $transition-fast;
+
+    &--open {
+      color: $color-foreground;
+      border-color: hsl-alpha($foreground-h, 0.18);
+
+      &:hover:not(:disabled) {
+        background-color: hsl-alpha($primary-h, 0.08);
+        border-color: hsl-alpha($primary-h, 0.4);
+        color: $color-primary;
+      }
+    }
+
+    &--download {
+      color: $color-foreground;
+      border-color: hsl-alpha($foreground-h, 0.18);
+
+      &:hover:not(:disabled) {
+        background-color: hsl-alpha($primary-h, 0.08);
+        border-color: hsl-alpha($primary-h, 0.4);
+        color: $color-primary;
+      }
+    }
+
+    &--visibility {
+      color: $color-muted-foreground;
+      border-color: hsl-alpha($foreground-h, 0.15);
+
+      &-share {
+        &:hover:not(:disabled) {
+          color: var(--color-success, #2e7d32);
+          background-color: rgba(46, 125, 50, 0.08);
+          border-color: rgba(46, 125, 50, 0.35);
+        }
+      }
+
+      &-private {
+        &:hover:not(:disabled) {
+          color: $color-foreground;
+          background-color: hsl-alpha($foreground-h, 0.06);
+          border-color: hsl-alpha($foreground-h, 0.3);
+        }
+      }
+    }
+
+    &--delete {
+      color: $color-destructive;
+      border-color: hsl-alpha($destructive-h, 0.25);
+
+      &:hover:not(:disabled) {
+        color: $color-destructive;
+        background-color: hsl-alpha($destructive-h, 0.08);
+        border-color: hsl-alpha($destructive-h, 0.5);
+      }
+    }
+
+    &--restore {
+      color: $color-primary;
+      border-color: hsl-alpha($primary-h, 0.3);
+
+      &:hover:not(:disabled) {
+        color: $color-primary;
+        background-color: hsl-alpha($primary-h, 0.08);
+        border-color: hsl-alpha($primary-h, 0.6);
+      }
+    }
+
+    &--permanent-delete {
+      color: $color-destructive;
+      border-color: hsl-alpha($destructive-h, 0.3);
+
+      &:hover:not(:disabled) {
+        color: $color-destructive;
+        background-color: hsl-alpha($destructive-h, 0.08);
+        border-color: hsl-alpha($destructive-h, 0.6);
+      }
+    }
+  }
+
+  &__file-status {
+    font-size: 10px;
+    font-weight: 500;
+    padding: 0.15rem 0.45rem;
+    border-radius: $radius-full;
+
+    &--available {
+      color: $color-success;
+      border-color: hsl-alpha($success-h, 0.3);
+      background-color: hsl-alpha($success-h, 0.08);
+    }
+
+    &--missing {
+      color: $color-destructive;
+      border-color: hsl-alpha($destructive-h, 0.3);
+      background-color: hsl-alpha($destructive-h, 0.08);
+    }
+  }
+
+  &__deletion-meta {
+    font-size: 11px;
+    color: $color-muted-foreground;
+    font-style: italic;
+    white-space: nowrap;
+  }
+
+  &__unavailable {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+    font-style: italic;
+    white-space: nowrap;
+    padding: $space-1 $space-2;
+  }
+
+  /* Responsive action controls */
+  @media (max-width: 480px) {
+    &__section-actions {
+      flex-direction: column;
+      align-items: stretch;
+      gap: $space-2;
+    }
+
+    &__actions-group {
+      width: 100%;
+      justify-content: stretch;
+
+      .documents-page__btn {
+        flex: 1;
+      }
+
+      &--end {
+        margin-left: 0;
+      }
+    }
+  }
+}
+
+/* Delete Confirmation Dialog */
+.document-delete-dialog {
+  max-width: 26rem;
+  padding: $space-6;
+  gap: $space-4;
+
+  &__message {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+    line-height: 1.5;
+    margin: 0;
+
+    strong {
+      color: $color-foreground;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $space-2;
+    padding-top: $space-2;
+  }
+}
+
+/* Restore Confirmation Dialog */
+.document-restore-dialog {
+  max-width: 28rem;
+  padding: $space-6;
+  gap: $space-4;
+
+  &__message {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+    line-height: 1.5;
+    margin: 0;
+
+    strong {
+      color: $color-foreground;
+    }
+  }
+
+  &__warning {
+    margin-top: $space-3;
+    padding: $space-3;
+    border-radius: $radius-md;
+    background-color: hsl-alpha($warning-h, 0.08);
+    border: 1px solid hsl-alpha($warning-h, 0.3);
+    font-size: 0.8125rem;
+    color: $color-warning;
+    display: flex;
+    gap: $space-2;
+    align-items: flex-start;
+    line-height: 1.4;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $space-2;
+    padding-top: $space-2;
+  }
+}
+
+/* Permanent Delete Confirmation Dialog */
+.document-permanent-delete-dialog {
+  max-width: 28rem;
+  padding: $space-6;
+  gap: $space-4;
+
+  &__message {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+    line-height: 1.5;
+    margin: 0;
+
+    strong {
+      color: $color-foreground;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $space-2;
+    padding-top: $space-2;
+  }
+}

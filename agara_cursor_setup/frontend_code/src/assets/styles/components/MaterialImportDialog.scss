@@ -1,0 +1,120 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.material-import-dialog {
+  &__content {
+    max-width: 64rem;
+    width: 95vw;
+  }
+
+  &__body {
+    > * + * {
+      margin-top: $space-3;
+    }
+  }
+
+  &__top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+  }
+
+  &__hint {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+  }
+
+  &__upload-row {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+  }
+
+  &__file-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__loading {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+  }
+
+  &__error {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-2 $space-3;
+    border-radius: $radius-lg;
+    background: rgba(220, 38, 38, 0.08);
+    color: #b91c1c;
+    font-size: 0.875rem;
+  }
+
+  &__summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-2;
+  }
+
+  &__table-wrap {
+    max-height: 22rem;
+    overflow: auto;
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+  }
+
+  &__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+
+    th,
+    td {
+      padding: 0.5rem 0.625rem;
+      border-bottom: 1px solid $color-border;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    th {
+      position: sticky;
+      top: 0;
+      background: $color-card;
+      font-weight: 600;
+      z-index: 1;
+    }
+  }
+
+  &__row--error {
+    background: rgba(220, 38, 38, 0.05);
+  }
+
+  &__rate-input {
+    min-width: 6.5rem;
+    height: 2rem;
+    font-size: 0.8rem;
+  }
+
+  &__validation-cell {
+    color: $color-muted-foreground;
+    min-width: 10rem;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: $space-2;
+  }
+
+  &__btn {
+    border-radius: $radius-xl;
+  }
+}

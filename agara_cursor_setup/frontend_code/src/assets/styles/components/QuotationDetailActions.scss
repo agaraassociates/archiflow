@@ -1,0 +1,38 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.quotation-detail-actions {
+  display: flex;
+  gap: $space-2;
+  flex-wrap: wrap;
+
+  &__icon {
+    width: $space-4;
+    height: $space-4;
+  }
+}
+
+.quotation-reject-dialog,
+.quotation-delete-dialog,
+.quotation-freeze-dialog {
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+    margin-top: $space-2;
+  }
+
+  &__text {
+    font-size: $font-size-sm;
+    color: hsl-alpha($foreground-h, 0.7);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: $space-3;
+    margin-top: $space-2;
+  }
+}

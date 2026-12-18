@@ -1,0 +1,109 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.document-upload-dialog {
+  &__content {
+    max-width: 30rem;
+    width: 100%;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+    margin-top: $space-3;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1_5;
+  }
+
+  &__field-help {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+  }
+
+  &__field-error {
+    font-size: 0.75rem;
+    color: $color-destructive;
+  }
+
+  &__file-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+    margin-top: $space-1;
+  }
+
+  &__visibility-options {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+    margin-top: $space-1;
+  }
+
+  &__radio-label {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-2_5;
+    padding: $space-2_5;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+      background-color: hsl-alpha($muted-h, 0.4);
+    }
+
+    &--active {
+      border-color: $color-primary;
+      background-color: hsl-alpha($primary-h, 0.04);
+    }
+
+    input[type="radio"] {
+      margin-top: 0.15rem;
+      accent-color: $color-primary;
+      cursor: pointer;
+    }
+  }
+
+  &__radio-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+  }
+
+  &__radio-title {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: $color-foreground;
+  }
+
+  &__radio-desc {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+    line-height: 1.35;
+  }
+
+  &__error-banner {
+    padding: $space-3;
+    border-radius: $radius-lg;
+    background-color: hsl-alpha($destructive-h, 0.1);
+    color: $color-destructive;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: $space-2;
+    margin-top: $space-2;
+  }
+}

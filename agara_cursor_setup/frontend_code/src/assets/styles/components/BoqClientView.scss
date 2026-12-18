@@ -1,0 +1,258 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.boq-client-view {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+
+  &__tabs {
+    width: 100%;
+  }
+
+  &__tab-count {
+    margin-left: $space-2;
+    padding: 0 $space-2;
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+    border-radius: 9999px;
+    background: rgba(15, 23, 42, 0.08);
+    color: $color-muted-foreground;
+  }
+
+  &__empty {
+    border-style: dashed;
+    margin-top: $space-4;
+  }
+
+  &__empty-content {
+    padding-top: $space-16;
+    padding-bottom: $space-16;
+    text-align: center;
+    color: $color-muted-foreground;
+  }
+
+  &__empty-title {
+    font-weight: 500;
+    color: $color-foreground;
+  }
+
+  &__empty-text {
+    font-size: 0.875rem;
+    margin-top: $space-1;
+  }
+
+  &__grid {
+    display: grid;
+    gap: $space-4;
+    margin-top: $space-4;
+
+    @include respond-to(sm) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  &__card {
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    }
+  }
+
+  &__deleted-card {
+    height: 100%;
+    border: 1px dashed rgba(239, 68, 68, 0.35);
+    background: rgba(254, 242, 242, 0.3);
+  }
+
+  &__card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    height: 100%;
+  }
+
+  &__card-content {
+    padding: $space-6;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    > * + * {
+      margin-top: $space-4;
+    }
+  }
+
+  &__card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: $space-3;
+  }
+
+  &__card-header-main {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+  }
+
+  &__card-icon-wrap {
+    display: flex;
+    width: $space-10;
+    height: $space-10;
+    min-width: $space-10;
+    align-items: center;
+    justify-content: center;
+    border-radius: $radius-xl;
+    background-color: hsl-alpha($primary-h, 0.1);
+  }
+
+  &__card-icon {
+    width: $space-5;
+    height: $space-5;
+    color: $color-primary;
+  }
+
+  &__card-title-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+  }
+
+  &__card-title {
+    font-weight: 600;
+  }
+
+  &__title-row {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    flex-wrap: wrap;
+  }
+
+  &__deleted-tag {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.125rem 0.5rem;
+    border-radius: 9999px;
+    background: rgba(239, 68, 68, 0.12);
+    color: #ef4444;
+  }
+
+  &__restriction-note {
+    font-size: 0.75rem;
+    color: #b91c1c;
+    margin-top: 0.25rem;
+  }
+
+  &__card-project {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+  }
+
+  &__card-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.875rem;
+  }
+
+  &__card-items {
+    color: $color-muted-foreground;
+  }
+
+  &__card-total {
+    font-weight: 700;
+  }
+
+  &__card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+    padding-top: $space-2;
+    border-top: 1px solid rgba(15, 23, 42, 0.06);
+  }
+
+  &__card-updated {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+  }
+
+  &__delete-btn {
+    border-radius: 9999px;
+    color: #ef4444;
+    padding: $space-1;
+    height: auto;
+
+    &:hover {
+      background: rgba(239, 68, 68, 0.1);
+      color: #dc2626;
+    }
+  }
+
+  &__action-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  &__action-group {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__btn-icon {
+    width: 0.875rem;
+    height: 0.875rem;
+    margin-right: 0.25rem;
+  }
+}
+
+/* Dialogs */
+.boq-delete-dialog,
+.boq-restore-dialog,
+.boq-permanent-delete-dialog {
+  max-width: 28rem;
+  padding: $space-6;
+  gap: $space-4;
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__message {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+    line-height: 1.5;
+    margin: 0;
+
+    strong {
+      color: $color-foreground;
+    }
+  }
+
+  &__warning {
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    padding: $space-2 $space-3;
+    border-radius: $radius-md;
+    background: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $space-2;
+    padding-top: $space-2;
+  }
+}

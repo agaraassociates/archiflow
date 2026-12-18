@@ -1,0 +1,565 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.client-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+  padding-bottom: $space-16;
+  @include fade-in;
+
+  @include respond-to(lg) {
+    padding-bottom: $space-8;
+  }
+
+  // --- Offline Banner ---
+  &__offline-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: $space-3 $space-4;
+    border-radius: $radius-xl;
+    background: rgba(234, 179, 8, 0.12);
+    border: 1px solid rgba(234, 179, 8, 0.3);
+    color: var(--color-warning, #eab308);
+    font-size: 0.8125rem;
+
+    &-left {
+      display: flex;
+      align-items: center;
+      gap: $space-2_5;
+    }
+
+    &-btn {
+      background: transparent;
+      border: 1px solid rgba(234, 179, 8, 0.4);
+      color: inherit;
+      padding: $space-1 $space-3;
+      border-radius: $radius-md;
+      font-size: 0.75rem;
+      cursor: pointer;
+      font-weight: 600;
+      @include transition(background-color);
+
+      &:hover {
+        background: rgba(234, 179, 8, 0.2);
+      }
+    }
+  }
+
+  // --- Welcome Banner ---
+  &__welcome-card {
+    border-radius: $radius-2xl;
+    padding: $space-5 $space-6;
+    background: linear-gradient(135deg, hsl-alpha($card-h, 0.95), hsl-alpha($card-h, 0.7));
+    border: 1px solid hsl-alpha($border-h, 0.5);
+    backdrop-filter: blur(12px);
+    box-shadow: $shadow-sm;
+  }
+
+  &__welcome-header {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+
+    @include respond-to(md) {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+
+  &__welcome-info {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+  }
+
+  &__welcome-tag {
+    font-size: 0.72rem;
+    color: $color-muted-foreground;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  &__welcome-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: $tracking-tight;
+    color: $color-heading;
+
+    @include respond-to(sm) {
+      font-size: 1.75rem;
+    }
+  }
+
+  &__welcome-desc {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+    max-width: 44rem;
+    line-height: 1.5;
+    margin-top: $space-1;
+  }
+
+  &__welcome-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $space-2;
+    flex-shrink: 0;
+  }
+
+  &__pill {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-1_5 $space-3;
+    border-radius: $radius-full;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background: hsl-alpha($surface-h, 0.7);
+    border: 1px solid hsl-alpha($border-h, 0.5);
+    color: $color-heading;
+  }
+
+  // --- KPI Grid ---
+  &__kpis {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-3_5;
+
+    @include respond-to(sm) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include respond-to(lg) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  &__kpi-card {
+    border-radius: $radius-xl;
+    padding: $space-4 $space-5;
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+    background: linear-gradient(145deg, hsl-alpha($card-h, 0.9), hsl-alpha($card-h, 0.6));
+    border: 1px solid hsl-alpha($border-h, 0.5);
+    backdrop-filter: blur(8px);
+    box-shadow: $shadow-sm;
+    @include transition(transform, box-shadow);
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: $shadow-md;
+    }
+  }
+
+  &__kpi-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__kpi-icon-wrap {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: $radius-lg;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: hsl-alpha($primary-h, 0.12);
+    color: $color-primary;
+    border: 1px solid hsl-alpha($primary-h, 0.25);
+
+    &--success {
+      background: rgba(34, 197, 94, 0.12);
+      color: #22c55e;
+      border-color: rgba(34, 197, 94, 0.25);
+    }
+
+    &--warning {
+      background: rgba(234, 179, 8, 0.12);
+      color: #eab308;
+      border-color: rgba(234, 179, 8, 0.25);
+    }
+
+    &--info {
+      background: rgba(59, 130, 246, 0.12);
+      color: #3b82f6;
+      border-color: rgba(59, 130, 246, 0.25);
+    }
+  }
+
+  &__kpi-label {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: $color-muted-foreground;
+  }
+
+  &__kpi-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $color-heading;
+    letter-spacing: $tracking-tight;
+  }
+
+  &__kpi-subtext {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+  }
+
+  &__kpi-progress-bar {
+    width: 100%;
+    height: 6px;
+    background: hsl-alpha($surface-h, 0.8);
+    border-radius: $radius-full;
+    overflow: hidden;
+  }
+
+  &__kpi-progress-fill {
+    height: 100%;
+    background: $color-primary;
+    border-radius: $radius-full;
+    transition: width 0.4s ease;
+  }
+
+  // --- Quick Actions ---
+  &__section-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: $color-heading;
+    margin-bottom: $space-3;
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__quick-actions-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-3;
+
+    @include respond-to(sm) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include respond-to(md) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include respond-to(xl) {
+      grid-template-columns: repeat(5, 1fr);
+    }
+  }
+
+  &__quick-action-item {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2_5;
+    padding: $space-4;
+    border-radius: $radius-xl;
+    background: linear-gradient(135deg, hsl-alpha($card-h, 0.85), hsl-alpha($surface-h, 0.6));
+    border: 1px solid hsl-alpha($border-h, 0.5);
+    text-decoration: none;
+    color: inherit;
+    @include transition(all);
+
+    &:hover {
+      background: hsl-alpha($surface-hover-h, 0.8);
+      border-color: hsl-alpha($primary-h, 0.35);
+      transform: translateY(-2px);
+      box-shadow: $shadow-sm;
+
+      .client-dashboard__quick-action-arrow {
+        transform: translateX(3px);
+        color: $color-primary;
+      }
+    }
+  }
+
+  &__quick-action-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__quick-action-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: $radius-lg;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: hsl-alpha($primary-h, 0.1);
+    color: $color-primary;
+    border: 1px solid hsl-alpha($primary-h, 0.2);
+  }
+
+  &__quick-action-arrow {
+    font-size: 1rem;
+    color: $color-muted-foreground;
+    @include transition(transform, color);
+  }
+
+  &__quick-action-title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: $color-heading;
+  }
+
+  &__quick-action-desc {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+    line-height: 1.4;
+  }
+
+  // --- Bottom Grid (Alerts + Profile) ---
+  &__bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-4;
+
+    @include respond-to(lg) {
+      grid-template-columns: 7fr 5fr;
+      align-items: start;
+    }
+  }
+
+  // --- Alerts Panel ---
+  &__alerts-card {
+    border-radius: $radius-2xl;
+    padding: $space-5;
+    background: linear-gradient(135deg, hsl-alpha($card-h, 0.95), hsl-alpha($card-h, 0.7));
+    border: 1px solid hsl-alpha($border-h, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__alerts-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__alerts-list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2_5;
+  }
+
+  &__alert-item {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-3;
+    padding: $space-3 $space-3_5;
+    border-radius: $radius-lg;
+    background: hsl-alpha($surface-h, 0.5);
+    border: 1px solid hsl-alpha($border-h, 0.4);
+    text-decoration: none;
+    color: inherit;
+    @include transition(background-color, border-color);
+
+    &:hover {
+      background: hsl-alpha($surface-hover-h, 0.8);
+      border-color: hsl-alpha($primary-h, 0.3);
+    }
+  }
+
+  &__alert-icon-wrap {
+    width: 2rem;
+    height: 2rem;
+    border-radius: $radius-md;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: hsl-alpha($primary-h, 0.1);
+    color: $color-primary;
+
+    &--deadline {
+      background: rgba(234, 179, 8, 0.12);
+      color: #eab308;
+    }
+
+    &--payment {
+      background: rgba(34, 197, 94, 0.12);
+      color: #22c55e;
+    }
+
+    &--project_status {
+      background: rgba(59, 130, 246, 0.12);
+      color: #3b82f6;
+    }
+  }
+
+  &__alert-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__alert-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+  }
+
+  &__alert-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: $color-heading;
+  }
+
+  &__alert-desc {
+    font-size: 0.78125rem;
+    color: $color-muted-foreground;
+    margin-top: $space-0_5;
+    line-height: 1.4;
+  }
+
+  &__alert-footer {
+    display: flex;
+    align-items: center;
+    gap: $space-2_5;
+    margin-top: $space-1_5;
+    font-size: 0.71875rem;
+    color: $color-muted-foreground;
+  }
+
+  &__alert-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: $space-8 $space-4;
+    gap: $space-2_5;
+  }
+
+  &__alert-empty-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    color: #22c55e;
+    opacity: 0.9;
+  }
+
+  &__alert-empty-title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: $color-heading;
+  }
+
+  &__alert-empty-desc {
+    font-size: 0.8125rem;
+    color: $color-muted-foreground;
+    max-width: 24rem;
+  }
+
+  // --- Profile Card ---
+  &__profile-card {
+    border-radius: $radius-2xl;
+    padding: $space-5;
+    background: linear-gradient(135deg, hsl-alpha($card-h, 0.95), hsl-alpha($card-h, 0.7));
+    border: 1px solid hsl-alpha($border-h, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__profile-user {
+    display: flex;
+    align-items: center;
+    gap: $space-3_5;
+  }
+
+  &__profile-avatar {
+    width: 3.25rem;
+    height: 3.25rem;
+    border-radius: $radius-full;
+    background: hsl-alpha($primary-h, 0.15);
+    border: 2px solid hsl-alpha($primary-h, 0.3);
+    color: $color-primary;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.125rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  &__profile-meta {
+    display: flex;
+    flex-direction: column;
+    gap: $space-0_5;
+    min-width: 0;
+  }
+
+  &__profile-name {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    color: $color-heading;
+    letter-spacing: $tracking-tight;
+  }
+
+  &__profile-company {
+    font-size: 0.8125rem;
+    color: $color-muted-foreground;
+  }
+
+  &__profile-rows {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+    padding: $space-3;
+    border-radius: $radius-lg;
+    background: hsl-alpha($surface-h, 0.4);
+    border: 1px solid hsl-alpha($border-h, 0.3);
+  }
+
+  &__profile-row {
+    display: flex;
+    align-items: center;
+    gap: $space-2_5;
+    font-size: 0.8125rem;
+    color: $color-foreground;
+
+    svg {
+      color: $color-muted-foreground;
+      flex-shrink: 0;
+    }
+  }
+
+  &__profile-notice {
+    font-size: 0.71875rem;
+    color: $color-muted-foreground;
+    line-height: 1.4;
+    padding-top: $space-1;
+    border-top: 1px solid hsl-alpha($border-h, 0.3);
+  }
+
+  &__profile-link {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: $color-primary;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: $space-1_5;
+    @include transition(opacity);
+
+    &:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+  }
+}
+

@@ -1,0 +1,134 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.client-form-dialog {
+  &__content {
+    max-width: 36rem;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: $radius-2xl;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+    margin-top: $space-2;
+  }
+
+  &__general-error {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-2_5 $space-3;
+    font-size: 0.8125rem;
+    color: $color-destructive;
+    background-color: hsl-alpha($destructive-h, 0.1);
+    border: 1px solid hsl-alpha($destructive-h, 0.25);
+    border-radius: $radius-lg;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: $space-3_5;
+
+    @include respond-to(sm) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1_5;
+
+    &--full {
+      grid-column: 1 / -1;
+    }
+  }
+
+  &__label {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: $color-foreground;
+  }
+
+  &__required {
+    color: $color-destructive;
+    margin-left: 2px;
+  }
+
+  &__input,
+  &__select {
+    border-radius: $radius-xl;
+  }
+
+  &__textarea {
+    border-radius: $radius-xl;
+    min-height: 5rem;
+    resize: vertical;
+  }
+
+  &__error-text {
+    font-size: 0.75rem;
+    color: $color-destructive;
+  }
+
+  &__portal-section {
+    padding: $space-3 $space-3_5;
+    border: 1px solid $color-border;
+    border-radius: $radius-xl;
+    background-color: hsl-alpha($muted-h, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+  }
+
+  &__checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: $space-2_5;
+    cursor: pointer;
+  }
+
+  &__checkbox {
+    width: 1rem;
+    height: 1rem;
+    cursor: pointer;
+    accent-color: $color-primary;
+  }
+
+  &__checkbox-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    color: $color-foreground;
+  }
+
+  &__portal-hint {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+    margin: 0;
+  }
+
+  &__optional {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+    font-weight: 400;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: $space-2_5;
+    padding-top: $space-2;
+    border-top: 1px solid $color-divider;
+  }
+
+  &__btn {
+    border-radius: $radius-xl;
+  }
+}
+

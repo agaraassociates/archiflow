@@ -1,0 +1,202 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.kanban-board {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-4;
+
+  @include respond-to(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include respond-to(xl) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  &__column {
+    border-radius: $radius-2xl;
+    padding: $space-4;
+
+    &--todo {
+      background-color: #f1f5f9;
+    }
+
+    &--in-progress {
+      background-color: #eff6ff;
+    }
+
+    &--inspection {
+      background-color: #fffbeb;
+    }
+
+    &--done {
+      background-color: #f0fdf4;
+    }
+  }
+
+  &__column-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: $space-4;
+  }
+
+  &__column-title {
+    font-size: $space-3 + $space-0_5;
+    font-weight: 600;
+  }
+
+  &__column-count {
+    font-size: $space-3;
+    color: $color-muted-foreground;
+    background-color: #ffffff;
+    border-radius: $radius-full;
+    padding: $space-0_5 $space-2;
+  }
+
+  &__tasks {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+  }
+
+  &__task {
+    cursor: pointer;
+    box-shadow: $shadow-sm;
+  }
+
+  &__task-content {
+    padding: $space-4;
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+  }
+
+  &__task-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: $space-2;
+  }
+
+  &__task-title {
+    font-size: $space-3 + $space-0_5;
+    font-weight: 500;
+    line-height: 1.375;
+  }
+
+  &__task-badge {
+    flex-shrink: 0;
+    font-size: 10px;
+  }
+
+  &__task-description {
+    font-size: $space-3;
+    color: $color-muted-foreground;
+  }
+
+  &__task-assignee {
+    font-size: $space-3;
+    color: $color-muted-foreground;
+  }
+
+  &__column-header-actions {
+    display: flex;
+    align-items: center;
+    gap: $space-1_5;
+  }
+
+  &__column-add-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: $radius-full;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    color: $color-muted-foreground;
+    cursor: pointer;
+    transition: all 0.15s ease;
+
+    &:hover {
+      color: $color-foreground;
+      background: #f8fafc;
+      border-color: rgba(0, 0, 0, 0.16);
+    }
+  }
+
+  &__task-header-right {
+    display: flex;
+    align-items: center;
+    gap: $space-1;
+    flex-shrink: 0;
+  }
+
+  &__task-menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: $radius-md;
+    border: none;
+    background: transparent;
+    color: $color-muted-foreground;
+    cursor: pointer;
+    transition: all 0.15s ease;
+
+    &:hover {
+      background: rgba(0, 0, 0, 0.06);
+      color: $color-foreground;
+    }
+  }
+
+  &__task-meta {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+    margin-top: $space-1;
+    padding-top: $space-2;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  &__task-meta-item {
+    display: flex;
+    align-items: center;
+    gap: $space-1_5;
+    font-size: $space-3;
+    color: $color-muted-foreground;
+
+    svg {
+      flex-shrink: 0;
+      opacity: 0.7;
+    }
+  }
+
+  &__empty-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: $space-2;
+    padding: $space-8 $space-3;
+    border: 1px dashed rgba(0, 0, 0, 0.12);
+    border-radius: $radius-xl;
+    background: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    font-size: $space-3;
+    color: $color-muted-foreground;
+  }
+
+  &__skeleton-task {
+    background: #ffffff;
+    border-radius: $radius-xl;
+    padding: $space-4;
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+    box-shadow: $shadow-sm;
+  }
+}

@@ -1,0 +1,51 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+@use "app-page-common" as *;
+
+.settings-page {
+  @include page-root;
+
+  &__tabs {
+    display: flex;
+    flex-direction: column;
+    gap: $space-6;
+  }
+
+  &__tabs-list {
+    display: inline-flex;
+    height: auto;
+    padding: $space-1;
+    gap: $space-1;
+    overflow-x: auto;
+    max-width: 100%;
+  }
+
+  &__tab-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-2 $space-4;
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  &__tab-icon {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+  }
+
+  &__tab-content {
+    margin-top: 0;
+
+    &--form {
+      max-width: 48rem;
+    }
+  }
+
+  &__client-profile {
+    width: 100%;
+    margin-top: $space-2;
+  }
+}
+

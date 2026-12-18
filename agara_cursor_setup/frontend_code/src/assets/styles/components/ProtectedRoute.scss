@@ -1,0 +1,58 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.protected-route {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background-color: $color-background;
+
+  &__spinner {
+    width: $space-10;
+    height: $space-10;
+    border-radius: $radius-full;
+    border: 2px solid $color-border;
+    border-top-color: $color-accent;
+    animation: protected-route-spin 1s linear infinite;
+  }
+
+  &__notice {
+    max-width: 26rem;
+    padding: $space-6;
+    border-radius: $radius-xl;
+    border: 1px solid $color-border;
+    background-color: $color-card;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+
+    h2 {
+      font-size: 1.125rem;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 0.875rem;
+      color: $color-muted-foreground;
+    }
+  }
+
+  &__retry-btn {
+    align-self: center;
+    padding: $space-2 $space-4;
+    border-radius: $radius-md;
+    background-color: $color-primary;
+    color: $color-primary-foreground;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+  }
+}
+
+@keyframes protected-route-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,124 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+@use "app-page-common" as *;
+
+.client-queries-page {
+  @include page-root;
+  display: flex;
+  flex-direction: column;
+  gap: $space-6;
+
+  &__header-bar {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+
+    @include respond-to(md) {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+
+  &__selector-card {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+    padding: $space-3 $space-4;
+    border-radius: $radius-xl;
+    background: hsl-alpha($card-h, 0.7);
+    border: 1px solid hsl-alpha($border-h, 0.4);
+    backdrop-filter: blur(8px);
+
+    @include respond-to(sm) {
+      flex-direction: row;
+      align-items: center;
+      gap: $space-3;
+    }
+  }
+
+  &__selector-label {
+    display: flex;
+    align-items: center;
+    gap: $space-1_5;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: $tracking-wider;
+    color: hsl-alpha($foreground-h, 0.65);
+    white-space: nowrap;
+  }
+
+  &__selector-icon {
+    width: 0.9rem;
+    height: 0.9rem;
+    color: $color-primary;
+  }
+
+  &__select {
+    min-width: 220px;
+    height: 38px;
+    border-radius: $radius-lg;
+    background: hsl-alpha($background-h, 0.8);
+    border: 1px solid hsl-alpha($border-h, 0.5);
+    color: $color-foreground;
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 0 $space-3;
+
+    &:focus {
+      outline: none;
+      border-color: $color-primary;
+    }
+  }
+
+  &__loading,
+  &__error,
+  &__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: $space-16 $space-6;
+    border-radius: $radius-2xl;
+    border: 1px dashed hsl-alpha($border-h, 0.6);
+    background: hsl-alpha($card-h, 0.4);
+    text-align: center;
+    gap: $space-3;
+  }
+
+  &__empty-icon,
+  &__error-icon {
+    width: 48px;
+    height: 48px;
+    color: hsl-alpha($foreground-h, 0.4);
+  }
+
+  &__error-icon {
+    color: $color-destructive;
+  }
+
+  &__empty-title,
+  &__error-title {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: $color-foreground;
+  }
+
+  &__empty-desc,
+  &__error-desc {
+    margin: 0;
+    max-width: 28rem;
+    font-size: 0.875rem;
+    color: hsl-alpha($foreground-h, 0.7);
+    line-height: 1.5;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+}
+

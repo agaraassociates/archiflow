@@ -1,0 +1,303 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+@use "app-page-common" as *;
+
+.client-detail-page {
+  @include page-root;
+
+  &__back-link {
+    @include page-back-link;
+  }
+
+  &__layout {
+    display: grid;
+    gap: $space-6;
+
+    @include respond-to(lg) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  &__sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: $space-6;
+
+    @include respond-to(lg) {
+      grid-column: span 1;
+    }
+  }
+
+  &__profile-card {
+    width: 100%;
+  }
+
+  &__profile-content {
+    padding: $space-6;
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__profile-header {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+  }
+
+  &__avatar {
+    width: $space-12;
+    height: $space-12;
+  }
+
+  &__avatar-fallback {
+    background-color: $color-secondary;
+  }
+
+  &__profile-name {
+    font-weight: 600;
+  }
+
+  &__profile-company {
+    font-size: 0.875rem;
+    @include text-muted;
+  }
+
+  &__contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+    font-size: 0.875rem;
+    @include text-muted;
+
+    p {
+      display: flex;
+      align-items: center;
+      gap: $space-2;
+    }
+
+    svg {
+      @include icon-sm;
+    }
+  }
+
+  &__stats {
+    @include page-stat-row;
+  }
+
+  &__stat-value {
+    font-weight: 700;
+
+    &--sm {
+      font-size: 0.875rem;
+    }
+  }
+
+  &__stat-label {
+    @include page-stat-label;
+  }
+
+  &__notes {
+    font-size: 0.875rem;
+    @include text-muted;
+    font-style: italic;
+    border-top: 1px solid $color-border;
+    padding-top: $space-3;
+  }
+
+  &__main {
+    display: flex;
+    flex-direction: column;
+    gap: $space-6;
+
+    @include respond-to(lg) {
+      grid-column: span 2;
+    }
+  }
+
+  &__section-title {
+    font-size: 1.125rem;
+  }
+
+  &__section-content {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+  }
+
+  &__empty {
+    font-size: 0.875rem;
+    @include text-muted;
+  }
+
+  &__list-link {
+    @include page-list-link;
+  }
+
+  &__list-link-meta {
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  &__list-link-right {
+    text-align: right;
+  }
+
+  &__list-link-amount {
+    font-weight: 600;
+  }
+
+  &__comm-item {
+    padding: $space-3;
+    border-radius: $radius-xl;
+    border: 1px solid $color-border;
+  }
+
+  &__comm-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+  }
+
+  &__comm-subject {
+    font-weight: 500;
+    font-size: 0.875rem;
+  }
+
+  &__comm-badge {
+    @include badge-capitalize;
+    @include badge-xs;
+  }
+
+  &__comm-summary {
+    font-size: 0.75rem;
+    @include text-muted;
+    margin-top: $space-1;
+  }
+
+  &__comm-date {
+    font-size: 10px;
+    @include text-muted;
+  }
+
+  &__comm-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-3;
+  }
+
+  &__comm-loading {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-4 0;
+    font-size: 0.875rem;
+    @include text-muted;
+
+    svg {
+      @include icon-sm;
+    }
+  }
+
+  &__comm-error {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-3;
+    padding: $space-3;
+    border-radius: $radius-lg;
+    background-color: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    color: var(--color-danger, #ef4444);
+    font-size: 0.8125rem;
+
+    svg {
+      @include icon-sm;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    &-content {
+      display: flex;
+      flex-direction: column;
+      gap: $space-2;
+    }
+  }
+
+  &__comm-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+    margin-top: $space-2;
+  }
+
+  &__comm-author {
+    font-size: 10px;
+    @include text-muted;
+  }
+
+  &__account-card {
+    width: 100%;
+  }
+
+  &__account-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-3;
+  }
+
+  &__account-details {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3_5;
+  }
+
+  &__account-field {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+  }
+
+  &__account-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    @include text-muted;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  &__account-value {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: $color-foreground;
+  }
+
+  &__account-actions {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding-top: $space-2;
+    border-top: 1px solid $color-border;
+  }
+
+  &__account-empty {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+    padding: $space-1 0;
+  }
+
+  &__account-empty-text {
+    font-size: 0.875rem;
+    @include text-muted;
+    margin: 0;
+  }
+
+  &__dialog {
+    max-width: 32rem;
+    border-radius: $radius-2xl;
+  }
+}

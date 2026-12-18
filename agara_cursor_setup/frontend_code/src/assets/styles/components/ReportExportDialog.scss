@@ -1,0 +1,112 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.report-export-dialog {
+  &__content {
+    max-width: 32rem;
+    width: 100%;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+    margin-top: $space-3;
+  }
+
+  &__meta-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+    padding: $space-2_5 $space-3;
+    border-radius: $radius-md;
+    background-color: hsl-alpha($surface-h, 0.6);
+    border: 1px solid $color-border;
+    font-size: 0.8125rem;
+  }
+
+  &__meta-item {
+    display: flex;
+    align-items: center;
+    gap: $space-1_5;
+  }
+
+  &__meta-label {
+    color: $color-muted-foreground;
+  }
+
+  &__meta-val {
+    font-weight: 500;
+    color: $color-foreground;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1_5;
+  }
+
+  &__field-help {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+  }
+
+  &__field-error {
+    font-size: 0.75rem;
+    color: $color-destructive;
+  }
+
+  &__scope-preview {
+    padding: $space-3;
+    border-radius: $radius-lg;
+    background-color: hsl-alpha($primary-h, 0.06);
+    border: 1px solid hsl-alpha($primary-h, 0.2);
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    color: $color-foreground;
+  }
+
+  &__scope-header {
+    display: flex;
+    align-items: center;
+    gap: $space-1_5;
+    font-weight: 600;
+    margin-bottom: $space-1;
+    color: $color-foreground;
+  }
+
+  &__scope-icon {
+    width: 0.875rem;
+    height: 0.875rem;
+    color: $color-primary;
+  }
+
+  &__scope-desc {
+    color: $color-body;
+  }
+
+  &__scope-target {
+    font-weight: 600;
+    color: $color-foreground;
+  }
+
+  &__error-banner {
+    padding: $space-3;
+    border-radius: $radius-lg;
+    background-color: hsl-alpha($destructive-h, 0.1);
+    border: 1px solid hsl-alpha($destructive-h, 0.25);
+    color: $color-destructive;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: $space-2;
+    margin-top: $space-2;
+  }
+}

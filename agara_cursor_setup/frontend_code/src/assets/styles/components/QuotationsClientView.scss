@@ -1,0 +1,206 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.quotations-client-view {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+
+  &__empty-card {
+    border-style: dashed;
+  }
+
+  &__empty-content {
+    padding: $space-16 0;
+    text-align: center;
+    color: $color-muted-foreground;
+  }
+
+  &__empty-title {
+    font-weight: 500;
+    color: $color-foreground;
+  }
+
+  &__empty-subtitle {
+    font-size: $space-3 + $space-0_5;
+    margin-top: $space-1;
+  }
+
+  &__card-content {
+    padding: $space-6;
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+
+    @include respond-to(sm) {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+  }
+
+  &__title {
+    font-weight: 600;
+    font-size: $space-4 + $space-0_5;
+  }
+
+  &__project {
+    font-size: $space-3 + $space-0_5;
+    color: $color-muted-foreground;
+  }
+
+  &__meta {
+    font-size: $space-3;
+    color: $color-muted-foreground;
+  }
+
+  &__aside {
+    display: flex;
+    align-items: center;
+    gap: $space-4;
+  }
+
+  &__amount {
+    font-size: $space-6;
+    font-weight: 700;
+  }
+
+  &__tabs {
+    width: 100%;
+  }
+
+  &__tab-count {
+    margin-left: $space-2;
+    padding: 0 $space-2;
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+    border-radius: 9999px;
+    background: rgba(15, 23, 42, 0.08);
+    color: $color-muted-foreground;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+    margin-top: $space-4;
+  }
+
+  &__card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  &__card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    }
+  }
+
+  &__deleted-card {
+    border: 1px dashed rgba(239, 68, 68, 0.35);
+    background: rgba(254, 242, 242, 0.3);
+  }
+
+  &__title-row {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__deleted-tag {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.125rem 0.5rem;
+    border-radius: 9999px;
+    background: rgba(239, 68, 68, 0.12);
+    color: #ef4444;
+  }
+
+  &__restriction-note {
+    font-size: 0.75rem;
+    color: #b91c1c;
+    margin-top: 0.25rem;
+  }
+
+  &__delete-btn {
+    border-radius: 9999px;
+    color: #ef4444;
+
+    &:hover {
+      background: rgba(239, 68, 68, 0.1);
+      color: #dc2626;
+    }
+  }
+
+  &__action-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  &__action-group {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__btn-icon {
+    width: 0.875rem;
+    height: 0.875rem;
+    margin-right: 0.25rem;
+  }
+}
+
+/* Dialogs */
+.quotation-delete-dialog,
+.quotation-restore-dialog,
+.quotation-permanent-delete-dialog {
+  max-width: 28rem;
+  padding: $space-6;
+  gap: $space-4;
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__message {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+    line-height: 1.5;
+    margin: 0;
+
+    strong {
+      color: $color-foreground;
+    }
+  }
+
+  &__warning {
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    padding: $space-2 $space-3;
+    border-radius: $radius-md;
+    background: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $space-2;
+    padding-top: $space-2;
+  }
+}

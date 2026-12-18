@@ -1,0 +1,476 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+@use "app-page-common" as *;
+
+.clients-page {
+  @include page-root;
+
+  &__action-btn {
+    @include btn-rounded-xl;
+  }
+
+  &__action-icon {
+    @include icon-sm;
+  }
+
+  &__grid {
+    @include page-grid-2-3;
+  }
+
+  &__card-link {
+    @include card-link;
+  }
+
+  &__card {
+    @include card-full-height;
+  }
+
+  &__card-content {
+    padding: $space-6;
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-3;
+  }
+
+  &__avatar {
+    width: $space-10;
+    height: $space-10;
+  }
+
+  &__avatar-fallback {
+    background-color: $color-secondary;
+    color: $color-foreground;
+    font-size: 0.875rem;
+  }
+
+  &__card-info {
+    min-width: 0;
+    flex: 1;
+  }
+
+  &__client-name {
+    font-weight: 600;
+    font-size: 1.125rem;
+    @include text-truncate;
+  }
+
+  &__client-company {
+    font-size: 0.875rem;
+    @include text-muted;
+    @include text-truncate;
+  }
+
+  &__contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+    font-size: 0.875rem;
+    @include text-muted;
+
+    p:first-child {
+      @include text-truncate;
+    }
+  }
+
+  &__stats {
+    @include page-stat-row;
+  }
+
+  &__stat-value {
+    font-size: 1.125rem;
+    font-weight: 600;
+    @include text-tabular;
+
+    &--sm {
+      font-size: 0.875rem;
+    }
+  }
+
+  &__stat-label {
+    @include page-stat-label;
+  }
+
+  &__last-contact {
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  &__card-actions {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__edit-btn {
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    color: $color-muted-foreground;
+    border-radius: $radius-md;
+    transition: color 0.15s ease, background-color 0.15s ease;
+
+    &:hover {
+      color: $color-foreground;
+      background-color: $color-surface-hover;
+    }
+  }
+
+  &__edit-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  &__delete-btn {
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    color: $color-muted-foreground;
+    border-radius: $radius-md;
+    transition: color 0.15s ease, background-color 0.15s ease;
+
+    &:hover {
+      color: $color-destructive;
+      background-color: hsl-alpha($destructive-h, 0.1);
+    }
+  }
+
+  &__delete-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  &__tabs {
+    margin-top: $space-4;
+  }
+
+  &__tab-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: $space-2;
+    padding: 0 0.45rem;
+    height: 1.15rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    background-color: hsl-alpha($foreground-h, 0.08);
+    color: inherit;
+  }
+
+  &__toolbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: $space-4;
+
+    @media (max-width: $bp-sm) {
+      justify-content: stretch;
+      width: 100%;
+    }
+  }
+
+  &__sort-group {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+
+    @media (max-width: $bp-sm) {
+      width: 100%;
+      justify-content: space-between;
+    }
+  }
+
+  &__sort-label {
+    font-size: $font-size-sm;
+    color: $color-muted-foreground;
+    font-weight: $font-weight-medium;
+    white-space: nowrap;
+  }
+
+  &__sort-select {
+    width: auto;
+    min-width: 9.5rem;
+    height: 2.25rem;
+    font-size: $font-size-sm;
+
+    @media (max-width: $bp-sm) {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+
+  &__empty-wrap {
+    padding: $space-12 $space-4;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: $space-2;
+  }
+
+  &__empty-heading {
+    font-weight: 600;
+    font-size: 1.125rem;
+  }
+
+  &__empty-text {
+    font-size: 0.875rem;
+    @include text-muted;
+    max-width: 28rem;
+  }
+
+  &__recycle-list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__recycle-card {
+    border-radius: $radius-xl;
+    border: 1px dashed hsl-alpha($border-h, 0.8);
+    background-color: hsl-alpha($secondary-h, 0.2);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+
+    &:hover {
+      border-color: $color-primary;
+      background-color: hsl-alpha($secondary-h, 0.4);
+    }
+  }
+
+  &__recycle-content {
+    padding: $space-4 $space-6;
+    display: flex;
+    align-items: center;
+    gap: $space-4;
+    flex-wrap: wrap;
+  }
+
+  &__recycle-info {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+  }
+
+  &__recycle-title-row {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    flex-wrap: wrap;
+  }
+
+  &__recycle-name {
+    font-weight: 600;
+    font-size: 1rem;
+    @include text-truncate;
+  }
+
+  &__recycle-company {
+    font-size: 0.875rem;
+    @include text-muted;
+  }
+
+  &__type-badge {
+    @include badge-xs;
+  }
+
+  &__recycle-details {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+    font-size: 0.8rem;
+    @include text-muted;
+    flex-wrap: wrap;
+  }
+
+  &__recycle-meta {
+    margin-top: $space-1;
+  }
+
+  &__deletion-meta {
+    font-size: 0.75rem;
+    @include text-muted;
+    font-style: italic;
+  }
+
+  &__recycle-action {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    flex-shrink: 0;
+    gap: $space-2;
+  }
+
+  &__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-1_5;
+    font-size: 0.75rem;
+    padding: $space-1 $space-3;
+    height: auto;
+    min-height: 2rem;
+    border-radius: $radius-lg;
+
+    &--restore {
+      color: $color-primary;
+      border-color: hsl-alpha($primary-h, 0.3);
+
+      &:hover:not(:disabled) {
+        color: $color-primary;
+        background-color: hsl-alpha($primary-h, 0.08);
+        border-color: hsl-alpha($primary-h, 0.6);
+      }
+    }
+
+    &--permanent-delete {
+      color: $color-destructive;
+      border-color: hsl-alpha($destructive-h, 0.3);
+
+      &:hover:not(:disabled) {
+        color: $color-destructive;
+        background-color: hsl-alpha($destructive-h, 0.08);
+        border-color: hsl-alpha($destructive-h, 0.6);
+      }
+    }
+  }
+}
+
+/* Delete Confirmation Dialog */
+.client-delete-dialog {
+  max-width: 26rem;
+  padding: $space-6;
+  gap: $space-4;
+
+  &__message {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+    line-height: 1.5;
+    margin: 0;
+
+    strong {
+      color: $color-foreground;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+  }
+
+  &__error {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-3;
+    font-size: 0.8125rem;
+    color: $color-destructive;
+    background-color: hsl-alpha($destructive-h, 0.1);
+    border-radius: $radius-md;
+    border: 1px solid hsl-alpha($destructive-h, 0.2);
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $space-2;
+    padding-top: $space-2;
+  }
+}
+
+/* Restore Confirmation Dialog */
+.client-restore-dialog {
+  max-width: 28rem;
+  padding: $space-6;
+  gap: $space-4;
+
+  &__message {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+    line-height: 1.5;
+    margin: 0;
+
+    strong {
+      color: $color-foreground;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+  }
+
+  &__error {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-3;
+    font-size: 0.8125rem;
+    color: $color-destructive;
+    background-color: hsl-alpha($destructive-h, 0.1);
+    border-radius: $radius-md;
+    border: 1px solid hsl-alpha($destructive-h, 0.2);
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $space-2;
+    padding-top: $space-2;
+  }
+}
+
+/* Permanent Delete Confirmation Dialog */
+.client-permanent-delete-dialog {
+  max-width: 28rem;
+  padding: $space-6;
+  gap: $space-4;
+
+  &__message {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+    line-height: 1.5;
+    margin: 0;
+
+    strong {
+      color: $color-foreground;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+  }
+
+  &__error {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-3;
+    font-size: 0.8125rem;
+    color: $color-destructive;
+    background-color: hsl-alpha($destructive-h, 0.1);
+    border-radius: $radius-md;
+    border: 1px solid hsl-alpha($destructive-h, 0.2);
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $space-2;
+    padding-top: $space-2;
+  }
+}

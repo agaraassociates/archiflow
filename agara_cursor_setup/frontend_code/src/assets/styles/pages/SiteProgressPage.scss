@@ -1,0 +1,401 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+@use "app-page-common" as *;
+
+.site-progress-page {
+  @include page-root;
+
+  &__callout {
+    @include page-callout-primary;
+  }
+
+  &__callout-content {
+    @include page-callout-content;
+  }
+
+  &__callout-icon {
+    @include page-callout-icon;
+  }
+
+  &__callout-text {
+    @include page-callout-text;
+  }
+
+  &__tab-content {
+    margin-top: $space-6;
+  }
+
+  &__tab-content--stack {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+  }
+
+  &__photos-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-4;
+    margin-bottom: $space-4;
+    flex-wrap: wrap;
+  }
+
+  &__project-selector {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    min-width: 260px;
+    max-width: 400px;
+    flex: 1;
+  }
+
+  &__project-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    white-space: nowrap;
+    @include text-muted;
+  }
+
+  &__project-select {
+    flex: 1;
+  }
+
+  &__photos-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: $space-3;
+    padding: $space-10 $space-4;
+    text-align: center;
+    border-radius: $radius-lg;
+    background: var(--color-surface, #ffffff);
+    border: 1px dashed var(--color-border, #e2e8f0);
+    margin: $space-2 0;
+
+    &--loading {
+      color: var(--color-muted-foreground, #64748b);
+      border-style: solid;
+
+      svg {
+        color: var(--color-primary, #6366f1);
+      }
+    }
+
+    &--error {
+      border-color: rgba(220, 38, 38, 0.3);
+      background-color: rgba(220, 38, 38, 0.04);
+      color: var(--color-danger, #b95c5c);
+
+      svg {
+        color: var(--color-danger, #b95c5c);
+      }
+
+      p {
+        max-width: 480px;
+        font-size: 0.875rem;
+        margin: 0;
+      }
+    }
+
+    &--empty {
+      color: var(--color-muted-foreground, #64748b);
+
+      svg {
+        color: var(--color-muted-foreground, #94a3b8);
+      }
+    }
+  }
+
+  &__photos-empty-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-foreground, #0f172a);
+    margin: 0;
+  }
+
+  &__photos-empty-desc {
+    font-size: 0.875rem;
+    color: var(--color-muted-foreground, #64748b);
+    max-width: 440px;
+    margin: 0;
+  }
+
+  &__photo-grid {
+    @include page-grid-4;
+  }
+
+  &__photo-card {
+    overflow: hidden;
+  }
+
+  &__photo-media {
+    position: relative;
+    width: 100%;
+    height: 11rem;
+    background-color: var(--color-muted, #f1f5f9);
+    overflow: hidden;
+  }
+
+  &__photo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: scale(1.03);
+    }
+  }
+
+  &__photo-placeholder {
+    height: 11rem;
+    background: linear-gradient(to bottom right, #e2e8f0, #cbd5e1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+  }
+
+  &__photo-placeholder-icon {
+    opacity: 0.6;
+  }
+
+  &__photo-content {
+    padding: $space-3;
+  }
+
+  &__photo-caption {
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__photo-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+    margin-top: $space-1;
+  }
+
+  &__photo-date {
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  &__photo-author {
+    font-size: 0.75rem;
+    @include text-muted;
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__log-content {
+    padding: $space-4;
+    display: flex;
+    gap: $space-4;
+    align-items: flex-start;
+  }
+
+  &__log-date {
+    text-align: center;
+    flex-shrink: 0;
+    min-width: 2.5rem;
+  }
+
+  &__log-day {
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+
+  &__log-month {
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  &__log-main {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__log-summary {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    word-break: break-word;
+  }
+
+  &__log-workers {
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  &__log-creator {
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  &__log-actions {
+    display: flex;
+    align-items: center;
+    gap: $space-1;
+    flex-shrink: 0;
+    align-self: flex-start;
+  }
+
+  &__logs-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-4;
+    margin-bottom: $space-4;
+    flex-wrap: wrap;
+  }
+
+  &__logs-heading-group {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__issues-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-4;
+    margin-bottom: $space-4;
+    flex-wrap: wrap;
+  }
+
+  &__issues-heading-group {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+    flex-wrap: wrap;
+  }
+
+  &__issues-title-wrapper {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__issues-filters {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-2;
+    flex-wrap: wrap;
+  }
+
+  &__issues-select {
+    width: auto;
+    min-width: 9.5rem;
+    height: 2.25rem;
+    padding: $space-1 $space-3;
+    font-size: 0.8125rem;
+    line-height: normal;
+    border-radius: $radius-lg;
+    background-color: $color-background;
+    color: $color-foreground;
+    border: 1px solid $color-input;
+    box-sizing: border-box;
+    cursor: pointer;
+    vertical-align: middle;
+
+    &:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 2px hsl-alpha($ring-h, 0.16);
+    }
+
+    @media (max-width: $bp-sm) {
+      min-width: 8rem;
+    }
+  }
+
+  &__issue-content {
+    padding: $space-4;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: $space-4;
+    flex-wrap: wrap;
+  }
+
+  &__issue-main {
+    flex: 1;
+    min-width: 240px;
+  }
+
+  &__issue-header {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    flex-wrap: wrap;
+    margin-bottom: $space-1;
+  }
+
+  &__issue-title {
+    font-weight: 600;
+    font-size: 0.9375rem;
+    margin: 0;
+  }
+
+  &__issue-badges {
+    display: flex;
+    gap: $space-2;
+    align-items: center;
+  }
+
+  &__issue-desc {
+    font-size: 0.8125rem;
+    color: var(--color-muted-foreground, #64748b);
+    margin: $space-1 0 $space-2 0;
+    line-height: 1.4;
+  }
+
+  &__issue-meta {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+    flex-wrap: wrap;
+    font-size: 0.75rem;
+    color: var(--color-muted-foreground, #64748b);
+  }
+
+  &__issue-meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-1;
+  }
+
+  &__issue-actions {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    flex-wrap: wrap;
+  }
+
+  &__stats-grid {
+    @include page-grid-3;
+  }
+
+  &__stat-title {
+    font-size: 1rem;
+  }
+
+  &__stat-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  &__stat-label {
+    font-size: 0.875rem;
+    @include text-muted;
+  }
+}

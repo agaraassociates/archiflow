@@ -1,0 +1,177 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.client-profile-view {
+  display: flex;
+  flex-direction: column;
+  gap: $space-6;
+  max-width: 52rem;
+
+  &__hero-card {
+    border-radius: $radius-2xl;
+    border: 1px solid hsl-alpha($border-h, 0.5);
+    background: linear-gradient(135deg, hsl-alpha($card-h, 0.95), hsl-alpha($card-h, 0.7));
+    backdrop-filter: blur(12px);
+    padding: $space-6;
+    box-shadow: $shadow-sm;
+  }
+
+  &__hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+
+    @include respond-to(md) {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+
+  &__hero-left {
+    display: flex;
+    align-items: center;
+    gap: $space-4;
+  }
+
+  &__avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: $radius-full;
+    background: hsl-alpha($primary-h, 0.15);
+    border: 2px solid hsl-alpha($primary-h, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: $color-primary;
+    flex-shrink: 0;
+  }
+
+  &__hero-info {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+  }
+
+  &__hero-name {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: $color-foreground;
+    letter-spacing: -0.01em;
+  }
+
+  &__hero-company {
+    margin: 0;
+    font-size: 0.925rem;
+    color: hsl-alpha($foreground-h, 0.7);
+  }
+
+  &__hero-badges {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    flex-wrap: wrap;
+  }
+
+  &__details-card {
+    border-radius: $radius-2xl;
+    border: 1px solid hsl-alpha($border-h, 0.5);
+    background: hsl-alpha($card-h, 0.85);
+    backdrop-filter: blur(10px);
+    box-shadow: $shadow-sm;
+  }
+
+  &__details-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid hsl-alpha($border-h, 0.4);
+    padding: $space-4 $space-6;
+  }
+
+  &__details-title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: $color-foreground;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $space-5;
+    padding: $space-6;
+
+    @include respond-to(md) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1_5;
+    padding: $space-3 $space-3_5;
+    border-radius: $radius-xl;
+    background: hsl-alpha($surface-h, 0.4);
+    border: 1px solid hsl-alpha($border-h, 0.25);
+  }
+
+  &__field-label {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    font-size: 0.78rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: $tracking-wider;
+    color: hsl-alpha($foreground-h, 0.6);
+  }
+
+  &__field-icon {
+    width: 0.9rem;
+    height: 0.9rem;
+    color: $color-primary;
+  }
+
+  &__field-value {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: $color-foreground;
+    word-break: break-word;
+  }
+
+  &__notice-card {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-3_5;
+    border-radius: $radius-xl;
+    padding: $space-4 $space-5;
+    background: hsl-alpha($primary-h, 0.06);
+    border: 1px solid hsl-alpha($primary-h, 0.2);
+  }
+
+  &__notice-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: $color-primary;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  &__notice-text {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: hsl-alpha($foreground-h, 0.8);
+
+    strong {
+      color: $color-foreground;
+    }
+  }
+}
+

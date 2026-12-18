@@ -1,0 +1,760 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+@use "app-page-common" as *;
+
+.team-page {
+  @include page-root;
+
+  &__add-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-2;
+  }
+
+  &__btn-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  &__toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+    margin-bottom: $space-4;
+
+    @include respond-to(md) {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    &--tasks {
+      justify-content: flex-start;
+    }
+  }
+
+  &__task-filter-group {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    flex-wrap: wrap;
+  }
+
+  &__search-wrapper {
+    position: relative;
+    flex: 1;
+    max-width: 24rem;
+  }
+
+  &__search-icon {
+    position: absolute;
+    left: $space-3;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1rem;
+    height: 1rem;
+    color: resolve-hsl($muted-foreground-h);
+    pointer-events: none;
+  }
+
+  &__search-input {
+    padding-left: $space-9;
+  }
+
+  &__filter-group {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    flex-wrap: wrap;
+  }
+
+  &__filter-select {
+    width: auto;
+    min-width: 8rem;
+    font-size: 0.8125rem;
+    height: 2.25rem;
+  }
+
+  &__refresh-btn {
+    height: 2.25rem;
+    padding: 0 $space-2_5;
+  }
+
+  &__refresh-icon {
+    width: 1rem;
+    height: 1rem;
+
+    &--spin {
+      animation: spin 1s linear infinite;
+    }
+  }
+
+  &__layout {
+    display: grid;
+    gap: $space-6;
+
+    @include respond-to(lg) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &--single {
+      @include respond-to(lg) {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+
+  &__section-title {
+    font-size: 1.125rem;
+  }
+
+  &__card-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__member-list,
+  &__task-list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+  }
+
+  &__task-list {
+    gap: $space-2;
+  }
+
+  &__member-row,
+  &__task-row {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-3;
+    padding: $space-3;
+    border-radius: $radius-xl;
+    border: 1px solid $color-border;
+    background-color: $color-card;
+    @include transition(background-color border-color);
+
+    &:hover {
+      background-color: hsl-alpha($muted-h, 0.3);
+    }
+  }
+
+  &__member-row {
+    align-items: center;
+
+    &--inactive {
+      opacity: 0.65;
+      background-color: hsl-alpha($muted-h, 0.15);
+    }
+  }
+
+  &__avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  &__avatar-fallback {
+    background-color: $color-primary;
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
+
+  &__member-info,
+  &__task-info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__member-name-row {
+    display: flex;
+    align-items: center;
+    gap: $space-1_5;
+  }
+
+  &__member-name {
+    font-weight: 500;
+    font-size: 0.875rem;
+  }
+
+  &__you-badge {
+    display: inline-block;
+    padding: 0.1rem $space-1_5;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    border-radius: $radius-full;
+    background-color: hsl-alpha($primary-h, 0.12);
+    color: $color-primary;
+  }
+
+  &__restriction-indicator {
+    display: inline-flex;
+    align-items: center;
+    color: $color-warning;
+  }
+
+  &__shield-icon {
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+
+  &__member-role {
+    font-size: 0.75rem;
+    @include text-muted;
+    @include text-truncate;
+    margin-top: 0.125rem;
+  }
+
+  &__role-tag {
+    font-weight: 500;
+  }
+
+  &__member-email {
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  &__member-status {
+    flex-shrink: 0;
+  }
+
+  &__member-actions {
+    flex-shrink: 0;
+  }
+
+  &__action-trigger {
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border-radius: $radius-md;
+  }
+
+  &__more-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  &__menu-content {
+    min-width: 10rem;
+  }
+
+  &__menu-item {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    cursor: pointer;
+
+    &--danger {
+      color: $color-destructive;
+      &:hover {
+        background-color: hsl-alpha($destructive-h, 0.1);
+        color: $color-destructive;
+      }
+    }
+
+    &--success {
+      color: $color-success;
+      &:hover {
+        background-color: hsl-alpha($success-h, 0.1);
+        color: $color-success;
+      }
+    }
+  }
+
+  &__menu-icon {
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+
+  &__state-container {
+    padding: $space-8 $space-4;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: $space-2;
+
+    &--error {
+      background-color: rgba(220, 38, 38, 0.05);
+      border-radius: $radius-lg;
+      border: 1px dashed rgba(220, 38, 38, 0.25);
+    }
+  }
+
+  &__state-text {
+    font-size: 0.875rem;
+    @include text-muted;
+  }
+
+  &__error-title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: $color-destructive;
+  }
+
+  &__retry-btn {
+    margin-top: $space-2;
+  }
+
+  &__checkbox {
+    margin-top: $space-1;
+    width: $space-4;
+    height: $space-4;
+    border-radius: $radius-sm;
+    border: 1px solid $color-border;
+    accent-color: $color-primary;
+    cursor: pointer;
+  }
+
+  &__task-title {
+    font-size: 0.875rem;
+    font-weight: 500;
+
+    &--completed {
+      text-decoration: line-through;
+      @include text-muted;
+    }
+  }
+
+  &__task-meta {
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  // -----------------------------------------------------------------
+  // Dialog / Modal Form Styles
+  // -----------------------------------------------------------------
+  &__dialog {
+    max-width: 32rem;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+    margin-top: $space-2;
+  }
+
+  &__form-grid {
+    display: grid;
+    gap: $space-3;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1_5;
+  }
+
+  &__field-help {
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  &__required {
+    color: $color-destructive;
+  }
+
+  &__form-alert {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-2_5 $space-3;
+    border-radius: $radius-lg;
+    background-color: hsl-alpha($destructive-h, 0.1);
+    border: 1px solid hsl-alpha($destructive-h, 0.25);
+    color: $color-destructive;
+    font-size: 0.8125rem;
+  }
+
+  &__alert-icon {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+  }
+
+  &__locked-role {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-2 $space-3;
+    border-radius: $radius-md;
+    background-color: hsl-alpha($muted-h, 0.4);
+    border: 1px solid $color-border;
+    font-size: 0.875rem;
+    @include text-muted;
+  }
+
+  &__locked-icon {
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+
+  // -----------------------------------------------------------------
+  // Co-Founder Restrictions Box
+  // -----------------------------------------------------------------
+  &__restrictions-box {
+    border: 1px solid $color-border;
+    border-radius: $radius-xl;
+    padding: $space-3;
+    background-color: hsl-alpha($muted-h, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: $space-2_5;
+  }
+
+  &__restrictions-header {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-2_5;
+  }
+
+  &__restrictions-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: $color-warning;
+    flex-shrink: 0;
+    margin-top: 0.125rem;
+  }
+
+  &__restrictions-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  &__restrictions-subtitle {
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  &__restrictions-list {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+    max-height: 18rem;
+    overflow-y: auto;
+    padding-right: $space-1;
+  }
+
+  &__restrictions-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+    flex-wrap: wrap;
+  }
+
+  &__restrictions-search {
+    flex: 1;
+    min-width: 11rem;
+    height: 2rem;
+    font-size: 0.75rem;
+  }
+
+  &__restrictions-bulk-actions {
+    display: flex;
+    align-items: center;
+    gap: $space-1_5;
+  }
+
+  &__permission-module {
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+    padding: $space-2;
+    background-color: $color-card;
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+  }
+
+  &__permission-module-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+  }
+
+  &__permission-module-title {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  &__permission-module-items {
+    display: grid;
+    gap: $space-1_5;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+
+    @include respond-to(sm) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  &__readonly-banner {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-1_5;
+    font-size: 0.75rem;
+    @include text-muted;
+  }
+
+  &__restriction-item {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-2_5;
+    padding: $space-2;
+    border-radius: $radius-md;
+    border: 1px solid $color-border;
+    background-color: $color-card;
+    cursor: pointer;
+    @include transition(background-color border-color);
+
+    &:hover {
+      background-color: hsl-alpha($muted-h, 0.3);
+    }
+
+    &--checked {
+      border-color: $color-primary;
+      background-color: hsl-alpha($primary-h, 0.05);
+    }
+  }
+
+  &__restriction-checkbox {
+    margin-top: 0.2rem;
+    width: 1rem;
+    height: 1rem;
+    accent-color: $color-primary;
+    cursor: pointer;
+  }
+
+  &__restriction-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+  }
+
+  &__restriction-name {
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+
+  &__restriction-desc {
+    font-size: 0.6875rem;
+    @include text-muted;
+  }
+
+  &__dialog-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $space-2;
+    margin-top: $space-3;
+  }
+
+  // -----------------------------------------------------------------
+  // Details Modal
+  // -----------------------------------------------------------------
+  &__details-content {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+    margin-top: $space-2;
+  }
+
+  &__details-header {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+    padding-bottom: $space-3;
+    border-bottom: 1px solid $color-border;
+  }
+
+  &__details-avatar {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+
+  &__details-name {
+    font-size: 1.125rem;
+    font-weight: 600;
+  }
+
+  &__details-email {
+    font-size: 0.8125rem;
+    @include text-muted;
+  }
+
+  &__details-badges {
+    display: flex;
+    align-items: center;
+    gap: $space-1_5;
+    margin-top: $space-1_5;
+  }
+
+  &__details-metadata {
+    display: grid;
+    gap: $space-3;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+
+    @include respond-to(sm) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  &__meta-item {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-2_5;
+    border-radius: $radius-lg;
+    background-color: hsl-alpha($muted-h, 0.2);
+    border: 1px solid $color-border;
+  }
+
+  &__meta-icon {
+    width: 1rem;
+    height: 1rem;
+    color: resolve-hsl($muted-foreground-h);
+    flex-shrink: 0;
+  }
+
+  &__meta-label {
+    display: block;
+    font-size: 0.6875rem;
+    @include text-muted;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  &__meta-val {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    @include text-truncate;
+  }
+
+  &__details-restrictions {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+  }
+
+  &__details-section-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  &__details-restrictions-grid {
+    display: grid;
+    gap: $space-2;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+
+    @include respond-to(sm) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  &__details-restriction-pill {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    padding: $space-2;
+    border-radius: $radius-md;
+    border: 1px solid $color-border;
+    background-color: hsl-alpha($muted-h, 0.2);
+    font-size: 0.75rem;
+    color: resolve-hsl($muted-foreground-h);
+
+    &--granted {
+      border-color: hsl-alpha($success-h, 0.4);
+      background-color: hsl-alpha($success-h, 0.08);
+      color: $color-success;
+      font-weight: 500;
+    }
+  }
+
+  &__check-icon {
+    width: 0.875rem;
+    height: 0.875rem;
+    color: $color-success;
+    flex-shrink: 0;
+  }
+
+  &__cross-icon {
+    width: 0.875rem;
+    height: 0.875rem;
+    color: resolve-hsl($muted-foreground-h);
+    opacity: 0.5;
+    flex-shrink: 0;
+  }
+
+  // -----------------------------------------------------------------
+  // Activation / Deactivation Confirm Box
+  // -----------------------------------------------------------------
+  &__confirm-body {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+    margin-top: $space-2;
+  }
+
+  &__warning-box {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-3;
+    padding: $space-3;
+    border-radius: $radius-xl;
+    background-color: hsl-alpha($destructive-h, 0.08);
+    border: 1px solid hsl-alpha($destructive-h, 0.25);
+  }
+
+  &__warning-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: $color-destructive;
+    flex-shrink: 0;
+    margin-top: 0.125rem;
+  }
+
+  &__warning-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: $color-destructive;
+  }
+
+  &__warning-text {
+    font-size: 0.8125rem;
+    color: $color-foreground;
+    margin-top: 0.25rem;
+  }
+
+  &__founder-warning {
+    margin-top: $space-2;
+    padding: $space-1_5 $space-2;
+    border-radius: $radius-md;
+    background-color: hsl-alpha($warning-h, 0.15);
+    border: 1px solid hsl-alpha($warning-h, 0.3);
+    font-size: 0.75rem;
+    color: $color-warning;
+  }
+
+  &__info-text {
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

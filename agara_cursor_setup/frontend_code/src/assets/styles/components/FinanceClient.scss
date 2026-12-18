@@ -1,0 +1,222 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.finance-client {
+  display: flex;
+  flex-direction: column;
+  gap: $space-8;
+  @include fade-in;
+
+  &__stats {
+    display: grid;
+    gap: $space-4;
+
+    @include respond-to(sm) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: $space-3;
+    padding-bottom: $space-2;
+    border-bottom: 1px solid $color-border;
+  }
+
+  &__entity-tabs {
+    flex-grow: 1;
+    max-width: fit-content;
+  }
+
+  &__mode-tabs {
+    max-width: fit-content;
+  }
+
+  &__badge-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0.375rem;
+    padding: 0.1rem 0.45rem;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    background-color: hsl-alpha($muted-h, 0.8);
+    color: var(--color-foreground, #1f2937);
+
+    &--alert {
+      background-color: hsl-alpha($destructive-h, 0.15);
+      color: var(--color-danger, #ef4444);
+    }
+  }
+
+  &__section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: $space-2;
+  }
+
+  &__section-title {
+    font-size: $space-4 + $space-0_5;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  &__section-subtitle {
+    font-size: 0.8125rem;
+    color: $color-muted-foreground;
+    margin: 0.25rem 0 0 0;
+  }
+
+  &__category-tag {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border-radius: $radius-sm;
+    background-color: hsl-alpha($muted-h, 0.6);
+    color: var(--color-foreground, #374151);
+    text-transform: capitalize;
+  }
+
+  &__delete-btn {
+    color: var(--color-muted-foreground, #6b7280);
+    padding: $space-1 $space-2;
+
+    &:hover {
+      color: var(--color-danger, #ef4444);
+      background-color: hsl-alpha($destructive-h, 0.1);
+    }
+  }
+
+  &__perm-delete-btn {
+    color: var(--color-danger, #ef4444);
+    padding: $space-1 $space-2;
+
+    &:hover {
+      background-color: hsl-alpha($destructive-h, 0.15);
+    }
+  }
+
+  &__table-wrap {
+    padding: 0;
+    overflow-x: auto;
+  }
+
+  &__table {
+    width: 100%;
+    font-size: $space-3 + $space-0_5;
+    border-collapse: collapse;
+  }
+
+  &__thead-row {
+    border-bottom: 1px solid $color-border;
+    background-color: hsl-alpha($muted-h, 0.5);
+    text-align: left;
+  }
+
+  &__th {
+    padding: $space-3;
+  }
+
+  &__row {
+    border-bottom: 1px solid $color-border;
+
+    &:hover {
+      background-color: hsl-alpha($muted-h, 0.3);
+    }
+  }
+
+  &__td {
+    padding: $space-3;
+
+    &--bold {
+      font-weight: 500;
+    }
+  }
+
+  &__pagination {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $space-2;
+  }
+
+  &__pagination-text {
+    font-size: $space-3 + $space-0_5;
+    color: $color-muted-foreground;
+  }
+
+  &__pending-value {
+    font-size: $space-7 + $space-1;
+    font-weight: 700;
+  }
+
+  &__pending-meta {
+    font-size: $space-3 + $space-0_5;
+    color: $color-muted-foreground;
+  }
+
+  // Dialog styles
+  &__dialog {
+    max-width: 480px;
+  }
+
+  &__dialog-body {
+    display: flex;
+    flex-direction: column;
+    gap: $space-3;
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+
+  &__dialog-subtext {
+    font-size: 0.8125rem;
+    color: $color-muted-foreground;
+    margin: 0;
+  }
+
+  &__dialog-alert {
+    display: flex;
+    align-items: flex-start;
+    padding: 0.75rem;
+    border-radius: $radius-md;
+    font-size: 0.8125rem;
+    background-color: hsl-alpha($warning-h, 0.1);
+    color: var(--color-warning, #d97706);
+    border: 1px solid hsl-alpha($warning-h, 0.25);
+
+    &--danger {
+      background-color: hsl-alpha($destructive-h, 0.1);
+      color: var(--color-danger, #ef4444);
+      border: 1px solid hsl-alpha($destructive-h, 0.25);
+    }
+  }
+
+  &__dialog-error {
+    padding: 0.625rem 0.75rem;
+    border-radius: $radius-sm;
+    font-size: 0.8125rem;
+    background-color: hsl-alpha($destructive-h, 0.1);
+    color: var(--color-danger, #ef4444);
+    border: 1px solid hsl-alpha($destructive-h, 0.3);
+  }
+
+  &__dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: $space-2;
+    margin-top: $space-2;
+  }
+}

@@ -1,0 +1,65 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.quotation-revision-dialog {
+  &__content {
+    max-width: 28rem;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-4;
+  }
+
+  &__description {
+    font-size: 0.875rem;
+    color: $color-muted-foreground;
+    line-height: 1.4;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+  }
+
+  &__checkbox-field {
+    display: flex;
+    flex-direction: column;
+    gap: $space-1;
+    padding: $space-3;
+    background-color: hsl-alpha($muted-h, 0.1);
+    border-radius: $radius-md;
+    border: 1px solid $color-border;
+  }
+
+  &__checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: $space-2;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  &__checkbox {
+    width: 1rem;
+    height: 1rem;
+    accent-color: $color-primary;
+    cursor: pointer;
+  }
+
+  &__checkbox-help {
+    font-size: 0.75rem;
+    color: $color-muted-foreground;
+    margin-left: 1.5rem;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: $space-2;
+    margin-top: $space-2;
+  }
+}
